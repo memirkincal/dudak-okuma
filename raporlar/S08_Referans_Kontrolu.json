@@ -1,0 +1,256 @@
+[
+  {
+    "klip": "S08_01",
+    "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.26.23.mp4",
+    "sha256": "56a065d88b7116b3095d4aa49f950796805e9bc12070a2e767f7c001da52d3e4",
+    "referans_cumle": "Fotoğrafta bir masa gördüm.",
+    "referans_sozcuk": "masa",
+    "beklenen": "masa",
+    "whisper_small_temiz": "Huzur altında bir masaya gördüm.",
+    "ctc_dokum": "uozoraklı mini masa gördü",
+    "aralik_ms": [
+      1040,
+      1340
+    ],
+    "sure_ms": 2050,
+    "hedef_harf_log_olasiliklari": [
+      -0.02,
+      -0.0,
+      -0.01,
+      -0.02
+    ]
+  },
+  {
+    "klip": "S08_02",
+    "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.26.36.mp4",
+    "sha256": "88ff9bbb05d55464664bb6b5f50dd2f1c72cf31ea5141ea442fab6069d2ce55e",
+    "referans_cumle": "Fotoğrafta bir kasa gördüm.",
+    "referans_sozcuk": "kasa",
+    "beklenen": "kasa",
+    "whisper_small_temiz": "Fotoğrafta bir kasa gördüm.",
+    "ctc_dokum": "fotoğrafta bir kasa gördüm",
+    "aralik_ms": [
+      1280,
+      1600
+    ],
+    "sure_ms": 2251,
+    "hedef_harf_log_olasiliklari": [
+      -0.01,
+      -0.0,
+      -0.0,
+      -0.0
+    ]
+  },
+  {
+    "klip": "S08_03",
+    "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.26.55.mp4",
+    "sha256": "8cc837ef10d57cad56c6b2f64ea83ed8f224316cb7a3c6a05a2914fa48c5413f",
+    "referans_cumle": "Fotoğrafta bir kalem gördüm.",
+    "referans_sozcuk": "kalem",
+    "beklenen": "kalem",
+    "whisper_small_temiz": "fotoğrafta bir kalem gördüm",
+    "ctc_dokum": "fotoğrafta bir kalem gördüm",
+    "aralik_ms": [
+      980,
+      1360
+    ],
+    "sure_ms": 1809,
+    "hedef_harf_log_olasiliklari": [
+      -0.01,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0
+    ]
+  },
+  {
+    "klip": "S08_04",
+    "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.27.07.mp4",
+    "sha256": "03c6b2c0806bdaab024e227377f51106a56df05127af3c89e493e3cd2e85fb60",
+    "referans_cumle": "Fotoğrafta bir maşa gördüm.",
+    "referans_sozcuk": "maşa",
+    "beklenen": null,
+    "whisper_small_temiz": "fotoğrafta bir maşa gördüm",
+    "ctc_dokum": "fotoğrafta bir maşa gördüm",
+    "aralik_ms": [
+      1020,
+      1360
+    ],
+    "sure_ms": 2011,
+    "hedef_harf_log_olasiliklari": [
+      -0.0,
+      -0.02,
+      -0.05,
+      -0.01
+    ]
+  },
+  {
+    "klip": "S08_05",
+    "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.27.22.mp4",
+    "sha256": "7d1535f3a11a023fc52b19b21bd913b6bcdf8e14eb42fa5223d41a8bc9503b42",
+    "referans_cumle": "Fotoğrafta bir kaza gördüm.",
+    "referans_sozcuk": "kaza",
+    "beklenen": null,
+    "whisper_small_temiz": "Fotoğrafları bir de kazanıyorum",
+    "ctc_dokum": "fotoğrafları bir de kaza gördüm",
+    "aralik_ms": [
+      1220,
+      1560
+    ],
+    "sure_ms": 2228,
+    "hedef_harf_log_olasiliklari": [
+      -0.03,
+      -0.02,
+      -0.01,
+      -0.04
+    ]
+  },
+  {
+    "klip": "S08_06",
+    "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.27.33.mp4",
+    "sha256": "10e18d8bdf948f4705a6c5608e76f4270752202b4f4ccff8f1c1abfb3c66cd9c",
+    "referans_cumle": "Fotoğrafta bir kale gördüm.",
+    "referans_sozcuk": "kale",
+    "beklenen": null,
+    "whisper_small_temiz": "Fotoğrafta bir kale gördüğüm.",
+    "ctc_dokum": "fotoğrafta bir kale gördüm",
+    "aralik_ms": [
+      960,
+      1260
+    ],
+    "sure_ms": 1837,
+    "hedef_harf_log_olasiliklari": [
+      -0.18,
+      -0.0,
+      -0.0,
+      -0.02
+    ]
+  },
+  {
+    "klip": "S08_07",
+    "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.27.47.mp4",
+    "sha256": "75bfa470800de5c3f69835d78f4b454ee2e70b29162ab753c93808fe90e61ff5",
+    "referans_cumle": "Az önce gördüğüm şey bir masa.",
+    "referans_sozcuk": "masa",
+    "beklenen": "masa",
+    "whisper_small_temiz": "Az önce gördüğüm şey bir masa.",
+    "ctc_dokum": "az önce gördüğüm şey bir masa",
+    "aralik_ms": [
+      1800,
+      2140
+    ],
+    "sure_ms": 2273,
+    "hedef_harf_log_olasiliklari": [
+      -0.01,
+      -0.0,
+      -0.0,
+      -0.01
+    ]
+  },
+  {
+    "klip": "S08_08",
+    "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.28.01.mp4",
+    "sha256": "d1149d13f74fbf34d93a3dd216208bf6e6a1dbfe3bd21cc4c9eaaa8a32c9bb85",
+    "referans_cumle": "Az önce gördüğüm şey bir kasa.",
+    "referans_sozcuk": "kasa",
+    "beklenen": "kasa",
+    "whisper_small_temiz": "Az önce gördüğüm bir kasa.",
+    "ctc_dokum": "az önce gördüğüm şey bir kasa",
+    "aralik_ms": [
+      2240,
+      2620
+    ],
+    "sure_ms": 2781,
+    "hedef_harf_log_olasiliklari": [
+      -0.0,
+      -0.06,
+      -0.15,
+      -0.0
+    ]
+  },
+  {
+    "klip": "S08_09",
+    "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.28.17.mp4",
+    "sha256": "4eb929f10378aa7420eedf63d8ad1670999568f8f6039f6f3dbcdbb542be4b08",
+    "referans_cumle": "Az önce gördüğüm şey bir kalem.",
+    "referans_sozcuk": "kalem",
+    "beklenen": "kalem",
+    "whisper_small_temiz": "Az önce gördüğüm şey bir kalem.",
+    "ctc_dokum": "az önce gördüğüm şey bir kalem",
+    "aralik_ms": [
+      1540,
+      1920
+    ],
+    "sure_ms": 2129,
+    "hedef_harf_log_olasiliklari": [
+      -0.01,
+      -0.04,
+      -0.14,
+      -0.08,
+      -0.12
+    ]
+  },
+  {
+    "klip": "S08_10",
+    "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.28.37.mp4",
+    "sha256": "fb6c366c43f1aba1ad9d38a88d6a30a16fde22ea6a1f87405f3674b572408a1c",
+    "referans_cumle": "Az önce gördüğüm şey bir maşa.",
+    "referans_sozcuk": "maşa",
+    "beklenen": null,
+    "whisper_small_temiz": "az önce gördüğüm şey bir maşa",
+    "ctc_dokum": "az önce gördüğüm şeyi bir maşa",
+    "aralik_ms": [
+      1700,
+      2060
+    ],
+    "sure_ms": 2234,
+    "hedef_harf_log_olasiliklari": [
+      -0.0,
+      -0.0,
+      -0.02,
+      -0.0
+    ]
+  },
+  {
+    "klip": "S08_11",
+    "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.28.50.mp4",
+    "sha256": "8b253158178835eb0ec83e67fee1e6309a21ca59b513bde643d3fc1e2dfe52e0",
+    "referans_cumle": "Az önce gördüğüm şey bir kaza.",
+    "referans_sozcuk": "kaza",
+    "beklenen": null,
+    "whisper_small_temiz": "Az önce gördüğüm şey bir kaza.",
+    "ctc_dokum": "az önce gördüğüm şey bir kaza",
+    "aralik_ms": [
+      1840,
+      2160
+    ],
+    "sure_ms": 2533,
+    "hedef_harf_log_olasiliklari": [
+      -0.0,
+      -0.24,
+      -0.0,
+      -0.01
+    ]
+  },
+  {
+    "klip": "S08_12",
+    "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.29.03.mp4",
+    "sha256": "d76746ede2a01e281c42adacf9d3990ac3faf16c835ada9a427b7ee264123787",
+    "referans_cumle": "Az önce gördüğüm şey bir kale.",
+    "referans_sozcuk": "kale",
+    "beklenen": null,
+    "whisper_small_temiz": "Alınca gördüğüm şeyi bir kale.",
+    "ctc_dokum": "az önce gördüğüm şey bir kale",
+    "aralik_ms": [
+      1640,
+      1940
+    ],
+    "sure_ms": 2287,
+    "hedef_harf_log_olasiliklari": [
+      -0.01,
+      -0.05,
+      -0.0,
+      -0.06
+    ]
+  }
+]

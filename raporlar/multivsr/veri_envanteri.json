@@ -1,0 +1,35 @@
+{
+  "train": {
+    "pencere": 67728,
+    "yuz_izi": 11160,
+    "kaynak_video": 1084
+  },
+  "validation": {
+    "pencere": 460,
+    "yuz_izi": 236,
+    "kaynak_video": 18
+  },
+  "test": {
+    "pencere": 1500,
+    "yuz_izi": 240,
+    "kaynak_video": 38
+  },
+  "metadata_yeniden_bolumleme": {
+    "egitim": 61215,
+    "dogrulama": 6513
+  },
+  "yerel": {
+    "egitim": {
+      "sozcuk": 18,
+      "cumle": 10
+    },
+    "dogrulama": {
+      "sozcuk": 6,
+      "cumle": 2
+    },
+    "test": {
+      "sozcuk": 12,
+      "cumle": 0
+    }
+  }
+}

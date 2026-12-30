@@ -1,0 +1,20 @@
+[
+  {
+    "mod": "asr",
+    "dosya": "benchmarks/LRS3/models/LRS3_A_WER1.0/model.pth",
+    "bayt": 972562947,
+    "sha256": "B6443E830EDBDD1886854BA64219B29430ECA2EE055497FFC4F04419258FF3B2"
+  },
+  {
+    "mod": "vsr",
+    "dosya": "benchmarks/LRS3/models/LRS3_V_WER19.1/model.pth",
+    "bayt": 1001908942,
+    "sha256": "E740CEF369ABEABD0BA2C18E37A0661342E1D94D432D6CAA77755A11821D8FE3"
+  },
+  {
+    "mod": "avsr",
+    "dosya": "benchmarks/LRS3/models/LRS3_AV_WER0.9/model.pth",
+    "bayt": 1776719497,
+    "sha256": "16304660A2181629215F8C7390565750784379F6E8A2B5C8D155FD9574AFCD6E"
+  }
+]

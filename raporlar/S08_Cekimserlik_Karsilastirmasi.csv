@@ -1,0 +1,61 @@
+﻿Klip;Referans;Koşul;Önceki birleşim;Yeni birleşim;Yeni görüntü
+S08_01;masa;temiz;masa;hedef yok;hedef yok
+S08_01;masa;+10 dB;masa;hedef yok;hedef yok
+S08_01;masa;0 dB;masa;hedef yok;hedef yok
+S08_01;masa;-5 dB;masa;hedef yok;hedef yok
+S08_01;masa;susturulmus;masa;hedef yok;hedef yok
+S08_02;kasa;temiz;kasa;hedef yok;hedef yok
+S08_02;kasa;+10 dB;kasa;hedef yok;hedef yok
+S08_02;kasa;0 dB;kasa;hedef yok;hedef yok
+S08_02;kasa;-5 dB;kasa;hedef yok;hedef yok
+S08_02;kasa;susturulmus;kasa;hedef yok;hedef yok
+S08_03;kalem;temiz;kalem;kalem;hedef yok
+S08_03;kalem;+10 dB;kalem;kalem;hedef yok
+S08_03;kalem;0 dB;kalem;hedef yok;hedef yok
+S08_03;kalem;-5 dB;kalem;hedef yok;hedef yok
+S08_03;kalem;susturulmus;kalem;hedef yok;hedef yok
+S08_04;hedef yok;temiz;masa;hedef yok;hedef yok
+S08_04;hedef yok;+10 dB;masa;hedef yok;hedef yok
+S08_04;hedef yok;0 dB;masa;hedef yok;hedef yok
+S08_04;hedef yok;-5 dB;masa;hedef yok;hedef yok
+S08_04;hedef yok;susturulmus;masa;hedef yok;hedef yok
+S08_05;hedef yok;temiz;kasa;hedef yok;hedef yok
+S08_05;hedef yok;+10 dB;kasa;hedef yok;hedef yok
+S08_05;hedef yok;0 dB;kasa;hedef yok;hedef yok
+S08_05;hedef yok;-5 dB;kasa;hedef yok;hedef yok
+S08_05;hedef yok;susturulmus;kasa;hedef yok;hedef yok
+S08_06;hedef yok;temiz;kalem;hedef yok;hedef yok
+S08_06;hedef yok;+10 dB;kalem;hedef yok;hedef yok
+S08_06;hedef yok;0 dB;kalem;hedef yok;hedef yok
+S08_06;hedef yok;-5 dB;kalem;hedef yok;hedef yok
+S08_06;hedef yok;susturulmus;kalem;hedef yok;hedef yok
+S08_07;masa;temiz;masa;hedef yok;hedef yok
+S08_07;masa;+10 dB;masa;hedef yok;hedef yok
+S08_07;masa;0 dB;masa;hedef yok;hedef yok
+S08_07;masa;-5 dB;masa;hedef yok;hedef yok
+S08_07;masa;susturulmus;masa;hedef yok;hedef yok
+S08_08;kasa;temiz;kasa;kasa;hedef yok
+S08_08;kasa;+10 dB;kasa;kasa;hedef yok
+S08_08;kasa;0 dB;kasa;kasa;hedef yok
+S08_08;kasa;-5 dB;kasa;hedef yok;hedef yok
+S08_08;kasa;susturulmus;kasa;hedef yok;hedef yok
+S08_09;kalem;temiz;kalem;kalem;hedef yok
+S08_09;kalem;+10 dB;kalem;hedef yok;hedef yok
+S08_09;kalem;0 dB;kalem;hedef yok;hedef yok
+S08_09;kalem;-5 dB;kalem;hedef yok;hedef yok
+S08_09;kalem;susturulmus;kalem;hedef yok;hedef yok
+S08_10;hedef yok;temiz;masa;hedef yok;hedef yok
+S08_10;hedef yok;+10 dB;masa;hedef yok;hedef yok
+S08_10;hedef yok;0 dB;masa;hedef yok;hedef yok
+S08_10;hedef yok;-5 dB;masa;hedef yok;hedef yok
+S08_10;hedef yok;susturulmus;masa;hedef yok;hedef yok
+S08_11;hedef yok;temiz;kasa;hedef yok;hedef yok
+S08_11;hedef yok;+10 dB;kasa;hedef yok;hedef yok
+S08_11;hedef yok;0 dB;kasa;hedef yok;hedef yok
+S08_11;hedef yok;-5 dB;kasa;hedef yok;hedef yok
+S08_11;hedef yok;susturulmus;kasa;hedef yok;hedef yok
+S08_12;hedef yok;temiz;kalem;kalem;hedef yok
+S08_12;hedef yok;+10 dB;kalem;kalem;hedef yok
+S08_12;hedef yok;0 dB;kasa;hedef yok;hedef yok
+S08_12;hedef yok;-5 dB;kasa;hedef yok;hedef yok
+S08_12;hedef yok;susturulmus;kasa;hedef yok;hedef yok

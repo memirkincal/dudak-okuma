@@ -1,0 +1,295 @@
+{
+  "hedefler": [
+    "masa",
+    "kasa",
+    "kalem"
+  ],
+  "cihaz": "cuda:0",
+  "dogru": 8,
+  "toplam": 20,
+  "konusmaci_testleri": [
+    {
+      "konusmaci": "S01",
+      "dogru": 3,
+      "toplam": 5,
+      "egitim_klip_sayisi": 15
+    },
+    {
+      "konusmaci": "S02",
+      "dogru": 2,
+      "toplam": 4,
+      "egitim_klip_sayisi": 16
+    },
+    {
+      "konusmaci": "S03",
+      "dogru": 1,
+      "toplam": 5,
+      "egitim_klip_sayisi": 15
+    },
+    {
+      "konusmaci": "S04",
+      "dogru": 2,
+      "toplam": 6,
+      "egitim_klip_sayisi": 14
+    }
+  ],
+  "karisiklik_matrisi": [
+    [
+      1,
+      5,
+      1
+    ],
+    [
+      4,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      7
+    ]
+  ],
+  "klipler": [
+    {
+      "klip": "S01_masa_01",
+      "konusmaci": "S01",
+      "hedef": "masa",
+      "aralik_ms": [
+        1460,
+        1590
+      ],
+      "sha256": "efbe43a0689b1b2c7b6b6dfbe09452aa7fba6947b005ada4f9b615bd4b333293",
+      "tahmin": "kasa"
+    },
+    {
+      "klip": "S01_masa_02",
+      "konusmaci": "S01",
+      "hedef": "masa",
+      "aralik_ms": [
+        2540,
+        3050
+      ],
+      "sha256": "f718a8c5443c9c87edaef4e4f82756b73e501d66ff5b5fc48df180bf0e7f9b4c",
+      "tahmin": "masa"
+    },
+    {
+      "klip": "S01_kasa_01",
+      "konusmaci": "S01",
+      "hedef": "kasa",
+      "aralik_ms": [
+        1270,
+        1620
+      ],
+      "sha256": "025ad2128a9c2de09630fc3a319e940750d9e3c8465169a228e5b88c9f4594cb",
+      "tahmin": "masa"
+    },
+    {
+      "klip": "S01_kalem_01",
+      "konusmaci": "S01",
+      "hedef": "kalem",
+      "aralik_ms": [
+        1650,
+        2480
+      ],
+      "sha256": "9629113733034ce7c9259a72e2eae0752227b2ed89ef83cf4a130992015bf13b",
+      "tahmin": "kalem"
+    },
+    {
+      "klip": "S01_kalem_02",
+      "konusmaci": "S01",
+      "hedef": "kalem",
+      "aralik_ms": [
+        1900,
+        2680
+      ],
+      "sha256": "9cd63dadcd48c9e16c3bc2d2ee95cc5868ab3d51cfe180c9f0dafbc734bceda3",
+      "tahmin": "kalem"
+    },
+    {
+      "klip": "S02_masa_01",
+      "konusmaci": "S02",
+      "hedef": "masa",
+      "aralik_ms": [
+        970,
+        1380
+      ],
+      "sha256": "394365fb979c4605b71bf52ae041dff5bda64d1ea620acdf601a7e6fa2b55f87",
+      "tahmin": "kasa"
+    },
+    {
+      "klip": "S02_kasa_01",
+      "konusmaci": "S02",
+      "hedef": "kasa",
+      "aralik_ms": [
+        2330,
+        3250
+      ],
+      "sha256": "a5584e7ab343dd1782ded504088467c15b97e6682a5d2f3f3c4c4cb94725e81e",
+      "tahmin": "kalem"
+    },
+    {
+      "klip": "S02_kalem_01",
+      "konusmaci": "S02",
+      "hedef": "kalem",
+      "aralik_ms": [
+        1980,
+        2820
+      ],
+      "sha256": "bdb98d3cd4e584b361d8d637d5fa2bb87a08294880aed3d6bb8efa42aa5c325a",
+      "tahmin": "kalem"
+    },
+    {
+      "klip": "S02_kalem_02",
+      "konusmaci": "S02",
+      "hedef": "kalem",
+      "aralik_ms": [
+        1560,
+        2210
+      ],
+      "sha256": "7040a9228f4b2186529e2c81a467b9289943a63c348f738e2a45e65f5b1971a2",
+      "tahmin": "kalem"
+    },
+    {
+      "klip": "S03_masa_01",
+      "konusmaci": "S03",
+      "hedef": "masa",
+      "aralik_ms": [
+        1160,
+        1630
+      ],
+      "sha256": "2129e302177eaca6fbf7245bfdf76c8a05193235dd3e222666ead6c823f34c15",
+      "tahmin": "kalem"
+    },
+    {
+      "klip": "S03_masa_02",
+      "konusmaci": "S03",
+      "hedef": "masa",
+      "aralik_ms": [
+        1900,
+        2280
+      ],
+      "sha256": "abb8e123527885eb75b7ad76c8f223fa68eb1f70f4eb8f3aeb77e55ff56bee73",
+      "tahmin": "kasa"
+    },
+    {
+      "klip": "S03_kasa_01",
+      "konusmaci": "S03",
+      "hedef": "kasa",
+      "aralik_ms": [
+        1160,
+        1610
+      ],
+      "sha256": "55659c5f608d20cc78f32ab8b8222a1af37b22985e143d42e109ea170dd3606d",
+      "tahmin": "masa"
+    },
+    {
+      "klip": "S03_kalem_01",
+      "konusmaci": "S03",
+      "hedef": "kalem",
+      "aralik_ms": [
+        1100,
+        1650
+      ],
+      "sha256": "9b5b7e2e6837d7b5ea69833469e0db37d9a11a06c27ad82b8f090edce9584575",
+      "tahmin": "kalem"
+    },
+    {
+      "klip": "S03_kalem_02",
+      "konusmaci": "S03",
+      "hedef": "kalem",
+      "aralik_ms": [
+        1030,
+        1430
+      ],
+      "sha256": "e59cb256995932f71e2b9fdc249d3814318981a0ee18fd882bc571092ccabe30",
+      "tahmin": "kasa"
+    },
+    {
+      "klip": "S04_masa_01",
+      "konusmaci": "S04",
+      "hedef": "masa",
+      "aralik_ms": [
+        820,
+        1180
+      ],
+      "sha256": "edf325eb8b8909310eaf0628cfff79826b88e0379ab54da1ca2870d65ff8fcd5",
+      "tahmin": "kasa"
+    },
+    {
+      "klip": "S04_masa_02",
+      "konusmaci": "S04",
+      "hedef": "masa",
+      "aralik_ms": [
+        1160,
+        1610
+      ],
+      "sha256": "d2eee4fd95a8b4624bd267683c0a1b71a7825b1fb73f253e868ff8d9da7be8e0",
+      "tahmin": "kasa"
+    },
+    {
+      "klip": "S04_kasa_01",
+      "konusmaci": "S04",
+      "hedef": "kasa",
+      "aralik_ms": [
+        1170,
+        1580
+      ],
+      "sha256": "783ba342d08e46c051e2ca6e29b78e682f697c8709f03b90708385facd9b579a",
+      "tahmin": "masa"
+    },
+    {
+      "klip": "S04_kasa_02",
+      "konusmaci": "S04",
+      "hedef": "kasa",
+      "aralik_ms": [
+        1660,
+        1980
+      ],
+      "sha256": "95df18811d96e5d54db746e2724e05814d75ae1eee8d1086d560cb3d81494f1f",
+      "tahmin": "masa"
+    },
+    {
+      "klip": "S04_kalem_01",
+      "konusmaci": "S04",
+      "hedef": "kalem",
+      "aralik_ms": [
+        1130,
+        1610
+      ],
+      "sha256": "4a6aa8592212dfcac803a5705e63a2bd2b9be20a406f91d77eb3706db38094e3",
+      "tahmin": "kalem"
+    },
+    {
+      "klip": "S04_kalem_02",
+      "konusmaci": "S04",
+      "hedef": "kalem",
+      "aralik_ms": [
+        1030,
+        1460
+      ],
+      "sha256": "6d307143f7b587890b98fe2d8797eb354265afdc0b42dc1e0f762a62f9a65ef7",
+      "tahmin": "kalem"
+    }
+  ],
+  "haric": [
+    {
+      "klip": "S01_kasa_02",
+      "neden": "Hedef sınırı doğrulama bekliyor."
+    },
+    {
+      "klip": "S03_kasa_02",
+      "neden": "Hedef sınırı doğrulama bekliyor."
+    },
+    {
+      "klip": "S02_masa_02",
+      "neden": "Hedef sınırı doğrulama bekliyor."
+    },
+    {
+      "klip": "S02_kasa_02",
+      "neden": "Hedef sınırı doğrulama bekliyor."
+    }
+  ],
+  "yontem": "Auto-AVSR VSR dondurulmuş Conformer. Zaman boyunca ortalama özellik ve normalize sınıf merkezlerine kosinüs yakınlığı. Test konuşmacısı eğitimden ayrı. Demo ağırlıkları bütün uygun kliplerle tekrar eğitildi.",
+  "sinir": "Küçük pilot. Otomatik aralıklar yaklaşık. Çıktı üç aday arasındaki seçimdir."
+}

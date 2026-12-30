@@ -1,0 +1,266 @@
+{
+  "egitim": [
+    "S01",
+    "S02",
+    "S03",
+    "S04"
+  ],
+  "esik": 0.8850000000000002,
+  "fark_esigi": 0.0,
+  "gelistirme_hedef_sayisi": 24,
+  "gelistirme_hedef_dogru": 2,
+  "gelistirme_negatif_sayisi": 31,
+  "gelistirme_yanlis_alarm": 0,
+  "islenemeyen_negatif_pencereler": 0,
+  "kalibrasyon": "Konuşmacı dışı geliştirme taraması. Hedef dışı bağlam sözcüklerinde en fazla %10 yanlış alarm altında doğru hedef sayısını en yükseğe çıkar.",
+  "gelistirme_negatifleri": [
+    {
+      "klip": "S01_kalem_01",
+      "kelime": "var",
+      "aralik_ms": [
+        2660,
+        2900
+      ]
+    },
+    {
+      "klip": "S01_kasa_01",
+      "kelime": "bir",
+      "aralik_ms": [
+        1700,
+        1900
+      ]
+    },
+    {
+      "klip": "S01_kasa_01",
+      "kelime": "var",
+      "aralik_ms": [
+        2260,
+        2500
+      ]
+    },
+    {
+      "klip": "S01_kasa_02",
+      "kelime": "tezgahın",
+      "aralik_ms": [
+        1120,
+        1740
+      ]
+    },
+    {
+      "klip": "S01_kasa_02",
+      "kelime": "yanında",
+      "aralik_ms": [
+        1700,
+        2100
+      ]
+    },
+    {
+      "klip": "S01_masa_01",
+      "kelime": "bir",
+      "aralik_ms": [
+        1880,
+        2080
+      ]
+    },
+    {
+      "klip": "S01_masa_01",
+      "kelime": "var",
+      "aralik_ms": [
+        2400,
+        2640
+      ]
+    },
+    {
+      "klip": "S01_masa_02",
+      "kelime": "odanın",
+      "aralik_ms": [
+        1400,
+        1800
+      ]
+    },
+    {
+      "klip": "S01_masa_02",
+      "kelime": "ortasında",
+      "aralik_ms": [
+        1780,
+        2340
+      ]
+    },
+    {
+      "klip": "S02_kalem_01",
+      "kelime": "şurada",
+      "aralik_ms": [
+        2040,
+        2440
+      ]
+    },
+    {
+      "klip": "S02_kasa_02",
+      "kelime": "tezgahın",
+      "aralik_ms": [
+        1680,
+        2260
+      ]
+    },
+    {
+      "klip": "S02_kasa_02",
+      "kelime": "yanında",
+      "aralik_ms": [
+        2240,
+        2640
+      ]
+    },
+    {
+      "klip": "S02_masa_01",
+      "kelime": "şurada",
+      "aralik_ms": [
+        2260,
+        2660
+      ]
+    },
+    {
+      "klip": "S02_masa_02",
+      "kelime": "ortasında",
+      "aralik_ms": [
+        2580,
+        3140
+      ]
+    },
+    {
+      "klip": "S03_kalem_01",
+      "kelime": "var",
+      "aralik_ms": [
+        1840,
+        2100
+      ]
+    },
+    {
+      "klip": "S03_kalem_02",
+      "kelime": "buldum",
+      "aralik_ms": [
+        1840,
+        2260
+      ]
+    },
+    {
+      "klip": "S03_kasa_01",
+      "kelime": "var",
+      "aralik_ms": [
+        1900,
+        2160
+      ]
+    },
+    {
+      "klip": "S03_kasa_02",
+      "kelime": "tezgahın",
+      "aralik_ms": [
+        540,
+        1220
+      ]
+    },
+    {
+      "klip": "S03_kasa_02",
+      "kelime": "yanında",
+      "aralik_ms": [
+        1200,
+        1640
+      ]
+    },
+    {
+      "klip": "S03_kasa_02",
+      "kelime": "duruyor",
+      "aralik_ms": [
+        2180,
+        2660
+      ]
+    },
+    {
+      "klip": "S03_masa_01",
+      "kelime": "var",
+      "aralik_ms": [
+        1920,
+        2160
+      ]
+    },
+    {
+      "klip": "S03_masa_02",
+      "kelime": "odanın",
+      "aralik_ms": [
+        520,
+        980
+      ]
+    },
+    {
+      "klip": "S03_masa_02",
+      "kelime": "ortasında",
+      "aralik_ms": [
+        980,
+        1560
+      ]
+    },
+    {
+      "klip": "S03_masa_02",
+      "kelime": "bir",
+      "aralik_ms": [
+        1560,
+        1760
+      ]
+    },
+    {
+      "klip": "S04_kalem_01",
+      "kelime": "şurada",
+      "aralik_ms": [
+        500,
+        900
+      ]
+    },
+    {
+      "klip": "S04_kalem_01",
+      "kelime": "bir",
+      "aralik_ms": [
+        880,
+        1060
+      ]
+    },
+    {
+      "klip": "S04_kasa_01",
+      "kelime": "şurada",
+      "aralik_ms": [
+        420,
+        860
+      ]
+    },
+    {
+      "klip": "S04_kasa_01",
+      "kelime": "bir",
+      "aralik_ms": [
+        860,
+        1060
+      ]
+    },
+    {
+      "klip": "S04_kasa_02",
+      "kelime": "yanında",
+      "aralik_ms": [
+        1040,
+        1420
+      ]
+    },
+    {
+      "klip": "S04_kasa_02",
+      "kelime": "bir",
+      "aralik_ms": [
+        1420,
+        1600
+      ]
+    },
+    {
+      "klip": "S04_masa_01",
+      "kelime": "bir",
+      "aralik_ms": [
+        480,
+        660
+      ]
+    }
+  ]
+}

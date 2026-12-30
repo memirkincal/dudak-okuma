@@ -1,0 +1,25 @@
+﻿Klip;Beklenen;Whisper base;Whisper small;Kontrol durumu;Kullanılan hedef başlangıcı (ms);Kullanılan hedef bitişi (ms);Zaman kaynağı;İkinci modelin hedef penceresi (ms);Zaman kontrolü;Ses 0 dB;Görüntü;Birleşim 0 dB
+S01_kalem_01;kalem;Şurada bir kalem var.;Şurada bir kalem var.;İki Whisper çıktısı etiketi destekliyor;1650;2480;otomatik_aday;[1650, 2480];araliklar_ortusuyor;;kalem;kalem
+S01_kalem_02;kalem;Çandamda bir kalem boğulum.;Çantamda bir kalem bollum.;İki Whisper çıktısı etiketi destekliyor;1900;2680;otomatik_aday;[2060, 2920];araliklar_ortusuyor;;kalem;kalem
+S01_kasa_01;kasa;Şurada bir kasa var;Şurada bir kasa var.;İki Whisper çıktısı etiketi destekliyor;1270;1620;otomatik_aday;[1270, 1620];araliklar_ortusuyor;;masa;masa
+S01_kasa_02;kasa;Tez yöhen yanında bir masa duruyor.;tezgahın yanında bir masa duruyor.;Konuşmacı teyidi var, Whisper çıktıları farklı;2230;3060;gorsel_kontrol_adayi;;ikinci_model_aralik_vermedi;;masa;masa
+S01_masa_01;masa;Şurada bir masavar.;Şurada bir masa var.;İkinci Whisper modeli etiketi destekliyor;1460;1590;baglamli_otomatik_aday;[1480, 1770];araliklar_ortusuyor;;kasa;kasa
+S01_masa_02;masa;Odu'nun ortasında bir masa duruyor.;Odunun ortasında bir masa duruyor.;İki Whisper çıktısı etiketi destekliyor;2540;3050;otomatik_aday;[2150, 2540];araliklar_ortusmuyor;;kasa;kasa
+S02_kalem_01;kalem;Şurada bir kalem var.;Şurada bir kalem var.;İki Whisper çıktısı etiketi destekliyor;1980;2820;otomatik_aday;[2930, 4110];araliklar_ortusmuyor;;kalem;kalem
+S02_kalem_02;kalem;Çantamda bir kalem buldum.;Çantamda bir kalem buldum.;İki Whisper çıktısı etiketi destekliyor;1560;2210;otomatik_aday;[1560, 2210];araliklar_ortusuyor;;kalem;kalem
+S02_kasa_01;kasa;Şurada bir kasavar.;Şurada bir kasa var.;İkinci Whisper modeli etiketi destekliyor;2330;3250;baglamli_otomatik_aday;[1980, 2740];araliklar_ortusuyor;;kalem;kalem
+S02_kasa_02;kasa;Teziyahın yanında bir kasadırıyor.;Tezgahın yanında bir kasa duruyor.;İkinci Whisper modeli etiketi destekliyor;2130;2740;gorsel_kontrol_adayi;[3400, 3880];araliklar_ortusmuyor;;kalem;kalem
+S02_masa_01;masa;Şurada bir masa var.;Şurada bir masa var.;İki Whisper çıktısı etiketi destekliyor;970;1380;otomatik_aday;[2580, 3420];araliklar_ortusmuyor;masa;kasa;masa
+S02_masa_02;masa;Adanın ortasında bir masada bir ağır.;Odanın ortasında bir masa duruyor.;İkinci Whisper modeli etiketi destekliyor;2220;2850;gorsel_kontrol_adayi;[3740, 4490];araliklar_ortusmuyor;;kasa;kasa
+S03_kalem_01;kalem;Şurada bir kalem var.;Şurada bir kalem var.;İki Whisper çıktısı etiketi destekliyor;1100;1650;otomatik_aday;[1100, 1650];araliklar_ortusuyor;;kalem;kalem
+S03_kalem_02;kalem;çantamda bir kalem buldum;çantamda bir kalem buldum;İki Whisper çıktısı etiketi destekliyor;1030;1430;otomatik_aday;[1030, 1430];araliklar_ortusuyor;;kasa;kasa
+S03_kasa_01;kasa;Şurada bir kasa var;Şurada bir kasa var.;İki Whisper çıktısı etiketi destekliyor;1160;1610;otomatik_aday;[1160, 1610];araliklar_ortusuyor;;kasa;kasa
+S03_kasa_02;kasa;Tezgahın yanında bir masu duruyor.;Tezgahın yanında bir masu duruyor.;Konuşmacı teyidi var, Whisper çıktıları farklı;1720;2020;gorsel_kontrol_adayi;;ikinci_model_aralik_vermedi;;kasa;kasa
+S03_masa_01;masa;Şurada bir masa var.;Şurada bir masa var.;İki Whisper çıktısı etiketi destekliyor;1160;1630;otomatik_aday;[1160, 1630];araliklar_ortusuyor;;kalem;kalem
+S03_masa_02;masa;Ozanın ortasında bir masa duruyor.;Ozanın ortasında bir masa duruyor.;İki Whisper çıktısı etiketi destekliyor;1900;2280;otomatik_aday;[1900, 2280];araliklar_ortusuyor;;kasa;kasa
+S04_kalem_01;kalem;Şurada bir kalem var.;Şurada bir kalem var.;İki Whisper çıktısı etiketi destekliyor;1130;1610;otomatik_aday;[1130, 1610];araliklar_ortusuyor;;kalem;kalem
+S04_kalem_02;kalem;Şantamda bir kalem buldum;Çantamda bir kalem buldum.;İki Whisper çıktısı etiketi destekliyor;1030;1460;otomatik_aday;[1030, 1460];araliklar_ortusuyor;;kalem;kalem
+S04_kasa_01;kasa;Şurada bir kasa var.;Şurada bir kasa var.;İki Whisper çıktısı etiketi destekliyor;1170;1580;otomatik_aday;[1170, 1580];araliklar_ortusuyor;;masa;masa
+S04_kasa_02;kasa;Tez yiyen yanında bir kasa duruyor.;Tezgahın yanında bir kasa duruyor.;İki Whisper çıktısı etiketi destekliyor;1660;1980;otomatik_aday;[1900, 2270];araliklar_ortusuyor;;masa;masa
+S04_masa_01;masa;da bir masa var;Bir masa var.;İki Whisper çıktısı etiketi destekliyor;820;1180;otomatik_aday;[400, 860];araliklar_ortusuyor;;kasa;kasa
+S04_masa_02;masa;Ortizinden masa var;ortasından masa var;İki Whisper çıktısı etiketi destekliyor;1160;1610;otomatik_aday;[1450, 1800];araliklar_ortusuyor;;kasa;kasa

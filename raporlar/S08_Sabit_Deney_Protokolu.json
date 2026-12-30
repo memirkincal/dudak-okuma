@@ -1,0 +1,19 @@
+{
+  "egitim": [
+    "S01",
+    "S02",
+    "S03",
+    "S04"
+  ],
+  "siniflar": [
+    "masa",
+    "kasa",
+    "kalem",
+    null
+  ],
+  "esik": 0.6423220336437225,
+  "dogru_gelistirme_tahmin_sayisi": 16,
+  "esik_kurali": "Geliştirmede konuşmacı dışı doğru görsel tahminlerin maksimum kosinüs skorlarının 10. yüzdeliği.",
+  "ses_modeli_sha256": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898",
+  "birlesim": "Tek bir hedef sözcük tanınmışsa ses, aksi halde eşikli görüntü."
+}

@@ -1,0 +1,112 @@
+{
+  "S01_masa_02": {
+    "sha256": "f718a8c5443c9c87edaef4e4f82756b73e501d66ff5b5fc48df180bf0e7f9b4c",
+    "onceki_ms": [
+      2540,
+      3050
+    ],
+    "whisper_small_ms": [
+      2150,
+      2540
+    ],
+    "ctc_ms": [
+      2580,
+      2800
+    ],
+    "aralik_ms": [
+      2540,
+      2840
+    ],
+    "yontem": "Türkçe wav2vec2 CTC, serbest ve zorlamalı uyum + iki uçta 40 ms",
+    "kaynak": "https://huggingface.co/cahya/wav2vec2-base-turkish",
+    "model_sha256": "708dbdb83c2b6e8d82bb556bbe7c29a010792d9dc2b584ad1f56561d73f95834"
+  },
+  "S02_kalem_01": {
+    "sha256": "bdb98d3cd4e584b361d8d637d5fa2bb87a08294880aed3d6bb8efa42aa5c325a",
+    "onceki_ms": [
+      1980,
+      2820
+    ],
+    "whisper_small_ms": [
+      2930,
+      4110
+    ],
+    "ctc_ms": [
+      2660,
+      3000
+    ],
+    "aralik_ms": [
+      2620,
+      3040
+    ],
+    "yontem": "Türkçe wav2vec2 CTC, serbest ve zorlamalı uyum + iki uçta 40 ms",
+    "kaynak": "https://huggingface.co/cahya/wav2vec2-base-turkish",
+    "model_sha256": "708dbdb83c2b6e8d82bb556bbe7c29a010792d9dc2b584ad1f56561d73f95834"
+  },
+  "S02_kasa_02": {
+    "sha256": "9d0e576f99a69a5aa972b78ff7ca3f8b6e77b15bf06c7d226b1963d2f21538ee",
+    "onceki_ms": [
+      2130,
+      2740
+    ],
+    "whisper_small_ms": [
+      3400,
+      3880
+    ],
+    "ctc_ms": [
+      2840,
+      3060
+    ],
+    "aralik_ms": [
+      2800,
+      3100
+    ],
+    "yontem": "Türkçe wav2vec2 CTC, serbest ve zorlamalı uyum + iki uçta 40 ms",
+    "kaynak": "https://huggingface.co/cahya/wav2vec2-base-turkish",
+    "model_sha256": "708dbdb83c2b6e8d82bb556bbe7c29a010792d9dc2b584ad1f56561d73f95834"
+  },
+  "S02_masa_01": {
+    "sha256": "394365fb979c4605b71bf52ae041dff5bda64d1ea620acdf601a7e6fa2b55f87",
+    "onceki_ms": [
+      970,
+      1380
+    ],
+    "whisper_small_ms": [
+      2580,
+      3420
+    ],
+    "ctc_ms": [
+      2880,
+      3140
+    ],
+    "aralik_ms": [
+      2840,
+      3180
+    ],
+    "yontem": "Türkçe wav2vec2 CTC, serbest ve zorlamalı uyum + iki uçta 40 ms",
+    "kaynak": "https://huggingface.co/cahya/wav2vec2-base-turkish",
+    "model_sha256": "708dbdb83c2b6e8d82bb556bbe7c29a010792d9dc2b584ad1f56561d73f95834"
+  },
+  "S02_masa_02": {
+    "sha256": "24974ad1b0d0e7011d3aac4e74ecb745f70cec01a675462747e793bd84b46bb9",
+    "onceki_ms": [
+      2220,
+      2850
+    ],
+    "whisper_small_ms": [
+      3740,
+      4490
+    ],
+    "ctc_ms": [
+      3320,
+      3540
+    ],
+    "aralik_ms": [
+      3280,
+      3580
+    ],
+    "yontem": "Türkçe wav2vec2 CTC, serbest ve zorlamalı uyum + iki uçta 40 ms",
+    "kaynak": "https://huggingface.co/cahya/wav2vec2-base-turkish",
+    "model_sha256": "708dbdb83c2b6e8d82bb556bbe7c29a010792d9dc2b584ad1f56561d73f95834"
+  }
+}

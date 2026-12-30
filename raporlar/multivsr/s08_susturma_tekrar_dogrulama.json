@@ -1,0 +1,89 @@
+{
+  "ayni_sonuc": 12,
+  "klipler": [
+    {
+      "klip": "S08_01",
+      "dosya": "veri/multivsr/pilot_test/s08/S08_01.mp4",
+      "sha256": "c28c29f652833f7a8dbace75d67d1d078e5ce6f4709091c4380c1924a25953f6",
+      "gorsel_metin": "masa",
+      "esik_sonrasi": "masa"
+    },
+    {
+      "klip": "S08_02",
+      "dosya": "veri/multivsr/pilot_test/s08/S08_02.mp4",
+      "sha256": "bdd90fe592b758080b9f844ec77ca16c4739d18be1d69ebfa1ac00e8e3c91ecf",
+      "gorsel_metin": "kasa",
+      "esik_sonrasi": "kasa"
+    },
+    {
+      "klip": "S08_03",
+      "dosya": "veri/multivsr/pilot_test/s08/S08_03.mp4",
+      "sha256": "5cb8f3f5d139200cecb763ff325bed400b51db5b285101fba636310266a3e02d",
+      "gorsel_metin": "kalem",
+      "esik_sonrasi": "kalem"
+    },
+    {
+      "klip": "S08_04",
+      "dosya": "veri/multivsr/pilot_test/s08/S08_04.mp4",
+      "sha256": "2ac1a027b99ab70930f30849923c34518fb08096ab6c59273c6e60325684840b",
+      "gorsel_metin": "merhaba",
+      "esik_sonrasi": "hedef yok"
+    },
+    {
+      "klip": "S08_05",
+      "dosya": "veri/multivsr/pilot_test/s08/S08_05.mp4",
+      "sha256": "789c92734001314f90609c0011886466c0ee853e8de07f40db6fe4432c837f9e",
+      "gorsel_metin": "kasa",
+      "esik_sonrasi": "kasa"
+    },
+    {
+      "klip": "S08_06",
+      "dosya": "veri/multivsr/pilot_test/s08/S08_06.mp4",
+      "sha256": "84cca3bc49e23e9753c05754432b9ff081d4f1810ba2ebb9bf6e24f9cc91f8fd",
+      "gorsel_metin": "",
+      "esik_sonrasi": "hedef yok"
+    },
+    {
+      "klip": "S08_07",
+      "dosya": "veri/multivsr/pilot_test/s08/S08_07.mp4",
+      "sha256": "de0a4174ed2747129b46a076f7f7a10bce80eb1ce0c222d15a85ea7fb74ae29c",
+      "gorsel_metin": "masa",
+      "esik_sonrasi": "masa"
+    },
+    {
+      "klip": "S08_08",
+      "dosya": "veri/multivsr/pilot_test/s08/S08_08.mp4",
+      "sha256": "6e5cb62adcf308fe4a3148d5ebdc928e20a3d0eb405e7a32091fe593474b014b",
+      "gorsel_metin": "kalem",
+      "esik_sonrasi": "kalem"
+    },
+    {
+      "klip": "S08_09",
+      "dosya": "veri/multivsr/pilot_test/s08/S08_09.mp4",
+      "sha256": "d84f325618dd19c134378302493fcf0d31649a1ff74372f966af35fb03e72076",
+      "gorsel_metin": "kalem",
+      "esik_sonrasi": "kalem"
+    },
+    {
+      "klip": "S08_10",
+      "dosya": "veri/multivsr/pilot_test/s08/S08_10.mp4",
+      "sha256": "5889f16bf6d99bc3a098425fbeccb96ac674550a708fe93f4c6f11347bf945d5",
+      "gorsel_metin": "merhaba",
+      "esik_sonrasi": "hedef yok"
+    },
+    {
+      "klip": "S08_11",
+      "dosya": "veri/multivsr/pilot_test/s08/S08_11.mp4",
+      "sha256": "9ba5cc82360dec63a6a59dc4a0191781f819becce43bf5bf3e00aff9358b85a4",
+      "gorsel_metin": "kasa",
+      "esik_sonrasi": "hedef yok"
+    },
+    {
+      "klip": "S08_12",
+      "dosya": "veri/multivsr/pilot_test/s08/S08_12.mp4",
+      "sha256": "399f1af5fcfffb3ec9a2d431a1a4fd60f673d8ab9a26ebb7634c178611e1ffe5",
+      "gorsel_metin": "selam",
+      "esik_sonrasi": "hedef yok"
+    }
+  ]
+}

@@ -1,0 +1,2402 @@
+{
+  "protokol": {
+    "egitim": [
+      "S01",
+      "S02",
+      "S03",
+      "S04"
+    ],
+    "esik": 0.8850000000000002,
+    "fark_esigi": 0.0,
+    "gelistirme_hedef_sayisi": 24,
+    "gelistirme_hedef_dogru": 2,
+    "gelistirme_negatif_sayisi": 31,
+    "gelistirme_yanlis_alarm": 0,
+    "islenemeyen_negatif_pencereler": 0,
+    "kalibrasyon": "Konuşmacı dışı geliştirme taraması. Hedef dışı bağlam sözcüklerinde en fazla %10 yanlış alarm altında doğru hedef sayısını en yükseğe çıkar.",
+    "gelistirme_negatifleri": [
+      {
+        "klip": "S01_kalem_01",
+        "kelime": "var",
+        "aralik_ms": [
+          2660,
+          2900
+        ]
+      },
+      {
+        "klip": "S01_kasa_01",
+        "kelime": "bir",
+        "aralik_ms": [
+          1700,
+          1900
+        ]
+      },
+      {
+        "klip": "S01_kasa_01",
+        "kelime": "var",
+        "aralik_ms": [
+          2260,
+          2500
+        ]
+      },
+      {
+        "klip": "S01_kasa_02",
+        "kelime": "tezgahın",
+        "aralik_ms": [
+          1120,
+          1740
+        ]
+      },
+      {
+        "klip": "S01_kasa_02",
+        "kelime": "yanında",
+        "aralik_ms": [
+          1700,
+          2100
+        ]
+      },
+      {
+        "klip": "S01_masa_01",
+        "kelime": "bir",
+        "aralik_ms": [
+          1880,
+          2080
+        ]
+      },
+      {
+        "klip": "S01_masa_01",
+        "kelime": "var",
+        "aralik_ms": [
+          2400,
+          2640
+        ]
+      },
+      {
+        "klip": "S01_masa_02",
+        "kelime": "odanın",
+        "aralik_ms": [
+          1400,
+          1800
+        ]
+      },
+      {
+        "klip": "S01_masa_02",
+        "kelime": "ortasında",
+        "aralik_ms": [
+          1780,
+          2340
+        ]
+      },
+      {
+        "klip": "S02_kalem_01",
+        "kelime": "şurada",
+        "aralik_ms": [
+          2040,
+          2440
+        ]
+      },
+      {
+        "klip": "S02_kasa_02",
+        "kelime": "tezgahın",
+        "aralik_ms": [
+          1680,
+          2260
+        ]
+      },
+      {
+        "klip": "S02_kasa_02",
+        "kelime": "yanında",
+        "aralik_ms": [
+          2240,
+          2640
+        ]
+      },
+      {
+        "klip": "S02_masa_01",
+        "kelime": "şurada",
+        "aralik_ms": [
+          2260,
+          2660
+        ]
+      },
+      {
+        "klip": "S02_masa_02",
+        "kelime": "ortasında",
+        "aralik_ms": [
+          2580,
+          3140
+        ]
+      },
+      {
+        "klip": "S03_kalem_01",
+        "kelime": "var",
+        "aralik_ms": [
+          1840,
+          2100
+        ]
+      },
+      {
+        "klip": "S03_kalem_02",
+        "kelime": "buldum",
+        "aralik_ms": [
+          1840,
+          2260
+        ]
+      },
+      {
+        "klip": "S03_kasa_01",
+        "kelime": "var",
+        "aralik_ms": [
+          1900,
+          2160
+        ]
+      },
+      {
+        "klip": "S03_kasa_02",
+        "kelime": "tezgahın",
+        "aralik_ms": [
+          540,
+          1220
+        ]
+      },
+      {
+        "klip": "S03_kasa_02",
+        "kelime": "yanında",
+        "aralik_ms": [
+          1200,
+          1640
+        ]
+      },
+      {
+        "klip": "S03_kasa_02",
+        "kelime": "duruyor",
+        "aralik_ms": [
+          2180,
+          2660
+        ]
+      },
+      {
+        "klip": "S03_masa_01",
+        "kelime": "var",
+        "aralik_ms": [
+          1920,
+          2160
+        ]
+      },
+      {
+        "klip": "S03_masa_02",
+        "kelime": "odanın",
+        "aralik_ms": [
+          520,
+          980
+        ]
+      },
+      {
+        "klip": "S03_masa_02",
+        "kelime": "ortasında",
+        "aralik_ms": [
+          980,
+          1560
+        ]
+      },
+      {
+        "klip": "S03_masa_02",
+        "kelime": "bir",
+        "aralik_ms": [
+          1560,
+          1760
+        ]
+      },
+      {
+        "klip": "S04_kalem_01",
+        "kelime": "şurada",
+        "aralik_ms": [
+          500,
+          900
+        ]
+      },
+      {
+        "klip": "S04_kalem_01",
+        "kelime": "bir",
+        "aralik_ms": [
+          880,
+          1060
+        ]
+      },
+      {
+        "klip": "S04_kasa_01",
+        "kelime": "şurada",
+        "aralik_ms": [
+          420,
+          860
+        ]
+      },
+      {
+        "klip": "S04_kasa_01",
+        "kelime": "bir",
+        "aralik_ms": [
+          860,
+          1060
+        ]
+      },
+      {
+        "klip": "S04_kasa_02",
+        "kelime": "yanında",
+        "aralik_ms": [
+          1040,
+          1420
+        ]
+      },
+      {
+        "klip": "S04_kasa_02",
+        "kelime": "bir",
+        "aralik_ms": [
+          1420,
+          1600
+        ]
+      },
+      {
+        "klip": "S04_masa_01",
+        "kelime": "bir",
+        "aralik_ms": [
+          480,
+          660
+        ]
+      }
+    ]
+  },
+  "onceki_sonuclar": {
+    "temiz": {
+      "ses": {
+        "dogru": 8,
+        "toplam": 12,
+        "makro_f1": 0.5452380952380953,
+        "yanlis_alarm": 1,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            5
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.5095238095238095,
+        "yanlis_alarm": 6,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.5,
+        "yanlis_alarm": 6,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    "+10 dB": {
+      "ses": {
+        "dogru": 7,
+        "toplam": 12,
+        "makro_f1": 0.45833333333333326,
+        "yanlis_alarm": 1,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            5
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.5095238095238095,
+        "yanlis_alarm": 6,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.5,
+        "yanlis_alarm": 6,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    "0 dB": {
+      "ses": {
+        "dogru": 7,
+        "toplam": 12,
+        "makro_f1": 0.3431372549019608,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.5095238095238095,
+        "yanlis_alarm": 6,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.5095238095238095,
+        "yanlis_alarm": 6,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "-5 dB": {
+      "ses": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.16666666666666666,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.5095238095238095,
+        "yanlis_alarm": 6,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.5095238095238095,
+        "yanlis_alarm": 6,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "susturulmus": {
+      "ses": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.16666666666666666,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.5095238095238095,
+        "yanlis_alarm": 6,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.5095238095238095,
+        "yanlis_alarm": 6,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "sonuclar": {
+    "temiz": {
+      "ses": {
+        "dogru": 8,
+        "toplam": 12,
+        "makro_f1": 0.5452380952380953,
+        "yanlis_alarm": 1,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            5
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.16666666666666666,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 8,
+        "toplam": 12,
+        "makro_f1": 0.5452380952380953,
+        "yanlis_alarm": 1,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            5
+          ]
+        ]
+      }
+    },
+    "+10 dB": {
+      "ses": {
+        "dogru": 7,
+        "toplam": 12,
+        "makro_f1": 0.45833333333333326,
+        "yanlis_alarm": 1,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            5
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.16666666666666666,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 7,
+        "toplam": 12,
+        "makro_f1": 0.45833333333333326,
+        "yanlis_alarm": 1,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            5
+          ]
+        ]
+      }
+    },
+    "0 dB": {
+      "ses": {
+        "dogru": 7,
+        "toplam": 12,
+        "makro_f1": 0.3431372549019608,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.16666666666666666,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 7,
+        "toplam": 12,
+        "makro_f1": 0.3431372549019608,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      }
+    },
+    "-5 dB": {
+      "ses": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.16666666666666666,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.16666666666666666,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.16666666666666666,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      }
+    },
+    "susturulmus": {
+      "ses": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.16666666666666666,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.16666666666666666,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 6,
+        "toplam": 12,
+        "makro_f1": 0.16666666666666666,
+        "yanlis_alarm": 0,
+        "hedef_yok_toplam": 6,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            6
+          ]
+        ]
+      }
+    }
+  },
+  "klipler": [
+    {
+      "klip": "S08_01",
+      "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.26.23.mp4",
+      "sha256": "56a065d88b7116b3095d4aa49f950796805e9bc12070a2e767f7c001da52d3e4",
+      "referans_cumle": "Fotoğrafta bir masa gördüm.",
+      "referans_sozcuk": "masa",
+      "beklenen": "masa",
+      "whisper_small_temiz": "Huzur altında bir masaya gördüm.",
+      "ctc_dokum": "uozoraklı mini masa gördü",
+      "aralik_ms": [
+        1040,
+        1340
+      ],
+      "sure_ms": 2050,
+      "hedef_harf_log_olasiliklari": [
+        -0.02,
+        -0.0,
+        -0.01,
+        -0.02
+      ],
+      "gorsel_skorlar": {
+        "masa": 0.8599697947502136,
+        "kasa": 0.7847875356674194,
+        "kalem": 0.7178674340248108
+      },
+      "gorsel_tahmin": "masa",
+      "dokumler": {
+        "temiz": "O tarafta bilim asa gördü",
+        "+10 dB": "Bu zarar tabiyle masal ver.",
+        "0 dB": "-Bilgahatın inin mi? -Bilgahatın inin mi?",
+        "-5 dB": "(şahın çalar)",
+        "susturulmus": "Huzur atta minim yurtta."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        }
+      },
+      "yeni_gorsel_skorlar": {
+        "masa": 0.8599697947502136,
+        "kasa": 0.7847875356674194,
+        "kalem": 0.7178674340248108
+      },
+      "onceki_tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        }
+      }
+    },
+    {
+      "klip": "S08_02",
+      "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.26.36.mp4",
+      "sha256": "88ff9bbb05d55464664bb6b5f50dd2f1c72cf31ea5141ea442fab6069d2ce55e",
+      "referans_cumle": "Fotoğrafta bir kasa gördüm.",
+      "referans_sozcuk": "kasa",
+      "beklenen": "kasa",
+      "whisper_small_temiz": "Fotoğrafta bir kasa gördüm.",
+      "ctc_dokum": "fotoğrafta bir kasa gördüm",
+      "aralik_ms": [
+        1280,
+        1600
+      ],
+      "sure_ms": 2251,
+      "hedef_harf_log_olasiliklari": [
+        -0.01,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "gorsel_skorlar": {
+        "masa": 0.7379022240638733,
+        "kasa": 0.7635787725448608,
+        "kalem": 0.6875307559967041
+      },
+      "gorsel_tahmin": "kasa",
+      "dokumler": {
+        "temiz": "fotoğrafta bir kasam gördüm",
+        "+10 dB": "Otorakta bir kasam yöldüm.",
+        "0 dB": "Bu taraftan bir kasım var.",
+        "-5 dB": "Bu taraftan bir kısmı yok.",
+        "susturulmus": "fotoğrafda bir şey gördüm."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        }
+      },
+      "yeni_gorsel_skorlar": {
+        "masa": 0.7379022240638733,
+        "kasa": 0.7635787725448608,
+        "kalem": 0.6875307559967041
+      },
+      "onceki_tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        }
+      }
+    },
+    {
+      "klip": "S08_03",
+      "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.26.55.mp4",
+      "sha256": "8cc837ef10d57cad56c6b2f64ea83ed8f224316cb7a3c6a05a2914fa48c5413f",
+      "referans_cumle": "Fotoğrafta bir kalem gördüm.",
+      "referans_sozcuk": "kalem",
+      "beklenen": "kalem",
+      "whisper_small_temiz": "fotoğrafta bir kalem gördüm",
+      "ctc_dokum": "fotoğrafta bir kalem gördüm",
+      "aralik_ms": [
+        980,
+        1360
+      ],
+      "sure_ms": 1809,
+      "hedef_harf_log_olasiliklari": [
+        -0.01,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "gorsel_skorlar": {
+        "masa": 0.586334228515625,
+        "kasa": 0.6129801273345947,
+        "kalem": 0.7128549218177795
+      },
+      "gorsel_tahmin": "kalem",
+      "dokumler": {
+        "temiz": "Fotoğraflar bir kalem gördüm",
+        "+10 dB": "Kutur alıp bir kalem ölkün.",
+        "0 dB": "Kuturum, tabi kalemde.",
+        "-5 dB": "(Gerilim müziği)",
+        "susturulmus": "fotoğrafı bir şey mi öldü?"
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": null,
+          "birlesim": "kalem"
+        },
+        "+10 dB": {
+          "ses": "kalem",
+          "goruntu": null,
+          "birlesim": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        }
+      },
+      "yeni_gorsel_skorlar": {
+        "masa": 0.586334228515625,
+        "kasa": 0.6129801273345947,
+        "kalem": 0.7128549218177795
+      },
+      "onceki_tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        },
+        "+10 dB": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        }
+      }
+    },
+    {
+      "klip": "S08_04",
+      "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.27.07.mp4",
+      "sha256": "03c6b2c0806bdaab024e227377f51106a56df05127af3c89e493e3cd2e85fb60",
+      "referans_cumle": "Fotoğrafta bir maşa gördüm.",
+      "referans_sozcuk": "maşa",
+      "beklenen": null,
+      "whisper_small_temiz": "fotoğrafta bir maşa gördüm",
+      "ctc_dokum": "fotoğrafta bir maşa gördüm",
+      "aralik_ms": [
+        1020,
+        1360
+      ],
+      "sure_ms": 2011,
+      "hedef_harf_log_olasiliklari": [
+        -0.0,
+        -0.02,
+        -0.05,
+        -0.01
+      ],
+      "gorsel_skorlar": {
+        "masa": 0.7518789768218994,
+        "kasa": 0.709181010723114,
+        "kalem": 0.6308896541595459
+      },
+      "gorsel_tahmin": "masa",
+      "dokumler": {
+        "temiz": "fotoğrafta bir maaşı gördüm",
+        "+10 dB": "Kodaraftar bir maşlum yördü.",
+        "0 dB": "O kadar öpülüm açın bir öpülüm.",
+        "-5 dB": "Şurada duruyor mu?",
+        "susturulmus": "Fotoğrafda bir şey gördüm."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        }
+      },
+      "yeni_gorsel_skorlar": {
+        "masa": 0.7518789768218994,
+        "kasa": 0.709181010723114,
+        "kalem": 0.6308896541595459
+      },
+      "onceki_tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        }
+      }
+    },
+    {
+      "klip": "S08_05",
+      "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.27.22.mp4",
+      "sha256": "7d1535f3a11a023fc52b19b21bd913b6bcdf8e14eb42fa5223d41a8bc9503b42",
+      "referans_cumle": "Fotoğrafta bir kaza gördüm.",
+      "referans_sozcuk": "kaza",
+      "beklenen": null,
+      "whisper_small_temiz": "Fotoğrafları bir de kazanıyorum",
+      "ctc_dokum": "fotoğrafları bir de kaza gördüm",
+      "aralik_ms": [
+        1220,
+        1560
+      ],
+      "sure_ms": 2228,
+      "hedef_harf_log_olasiliklari": [
+        -0.03,
+        -0.02,
+        -0.01,
+        -0.04
+      ],
+      "gorsel_skorlar": {
+        "masa": 0.7112270593643188,
+        "kasa": 0.7615563869476318,
+        "kalem": 0.6893585920333862
+      },
+      "gorsel_tahmin": "kasa",
+      "dokumler": {
+        "temiz": "Fadar'ın da bir de kaza imli olayım.",
+        "+10 dB": "Yukarıdan bir de kazanıyor.",
+        "0 dB": "Kuzunluğun bir kuzunluğunu...",
+        "-5 dB": "(Korna sesi)",
+        "susturulmus": "Fazarlar da bir de tuttuğumun oradını."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        }
+      },
+      "yeni_gorsel_skorlar": {
+        "masa": 0.7112270593643188,
+        "kasa": 0.7615563869476318,
+        "kalem": 0.6893585920333862
+      },
+      "onceki_tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        }
+      }
+    },
+    {
+      "klip": "S08_06",
+      "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.27.33.mp4",
+      "sha256": "10e18d8bdf948f4705a6c5608e76f4270752202b4f4ccff8f1c1abfb3c66cd9c",
+      "referans_cumle": "Fotoğrafta bir kale gördüm.",
+      "referans_sozcuk": "kale",
+      "beklenen": null,
+      "whisper_small_temiz": "Fotoğrafta bir kale gördüğüm.",
+      "ctc_dokum": "fotoğrafta bir kale gördüm",
+      "aralik_ms": [
+        960,
+        1260
+      ],
+      "sure_ms": 1837,
+      "hedef_harf_log_olasiliklari": [
+        -0.18,
+        -0.0,
+        -0.0,
+        -0.02
+      ],
+      "gorsel_skorlar": {
+        "masa": 0.6180746555328369,
+        "kasa": 0.6878670454025269,
+        "kalem": 0.7601159811019897
+      },
+      "gorsel_tahmin": "kalem",
+      "dokumler": {
+        "temiz": "fotoğrafta bir kale gördü",
+        "+10 dB": "fotoğraflı bir kale görüntü.",
+        "0 dB": "Oturakta bir kimin yok.",
+        "-5 dB": "[...müzik çalıyor...]",
+        "susturulmus": "fotoğrafı da bir şey gördüm."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        }
+      },
+      "yeni_gorsel_skorlar": {
+        "masa": 0.6180746555328369,
+        "kasa": 0.6878670454025269,
+        "kalem": 0.7601159811019897
+      },
+      "onceki_tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        }
+      }
+    },
+    {
+      "klip": "S08_07",
+      "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.27.47.mp4",
+      "sha256": "75bfa470800de5c3f69835d78f4b454ee2e70b29162ab753c93808fe90e61ff5",
+      "referans_cumle": "Az önce gördüğüm şey bir masa.",
+      "referans_sozcuk": "masa",
+      "beklenen": "masa",
+      "whisper_small_temiz": "Az önce gördüğüm şey bir masa.",
+      "ctc_dokum": "az önce gördüğüm şey bir masa",
+      "aralik_ms": [
+        1800,
+        2140
+      ],
+      "sure_ms": 2273,
+      "hedef_harf_log_olasiliklari": [
+        -0.01,
+        -0.0,
+        -0.0,
+        -0.01
+      ],
+      "gorsel_skorlar": {
+        "masa": 0.7920816540718079,
+        "kasa": 0.7012830972671509,
+        "kalem": 0.6579762697219849
+      },
+      "gorsel_tahmin": "masa",
+      "dokumler": {
+        "temiz": "Az önce gördüğüm şey bir masal.",
+        "+10 dB": "Aduncu gördüğüm şey bilip masal.",
+        "0 dB": "Adem günlerim şanslı bir kumatla.",
+        "-5 dB": "Ademin bir daha, ben şeysinlikle.",
+        "susturulmus": "Az önce gördüğüm şey bir..."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        }
+      },
+      "yeni_gorsel_skorlar": {
+        "masa": 0.7920816540718079,
+        "kasa": 0.7012830972671509,
+        "kalem": 0.6579762697219849
+      },
+      "onceki_tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        }
+      }
+    },
+    {
+      "klip": "S08_08",
+      "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.28.01.mp4",
+      "sha256": "d1149d13f74fbf34d93a3dd216208bf6e6a1dbfe3bd21cc4c9eaaa8a32c9bb85",
+      "referans_cumle": "Az önce gördüğüm şey bir kasa.",
+      "referans_sozcuk": "kasa",
+      "beklenen": "kasa",
+      "whisper_small_temiz": "Az önce gördüğüm bir kasa.",
+      "ctc_dokum": "az önce gördüğüm şey bir kasa",
+      "aralik_ms": [
+        2240,
+        2620
+      ],
+      "sure_ms": 2781,
+      "hedef_harf_log_olasiliklari": [
+        -0.0,
+        -0.06,
+        -0.15,
+        -0.0
+      ],
+      "gorsel_skorlar": {
+        "masa": 0.6578524112701416,
+        "kasa": 0.683514416217804,
+        "kalem": 0.6205214262008667
+      },
+      "gorsel_tahmin": "kasa",
+      "dokumler": {
+        "temiz": "Az önce gördüğüm şey bir kasa",
+        "+10 dB": "bazen önce gördüğüm şey bir kasa",
+        "0 dB": "abin güldüğün şeyin bir kasa.",
+        "-5 dB": "abin bir garip bir şey hiç kafa.",
+        "susturulmus": "Az önce gördüğüm bir şey bir..."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kasa",
+          "goruntu": null,
+          "birlesim": "kasa"
+        },
+        "+10 dB": {
+          "ses": "kasa",
+          "goruntu": null,
+          "birlesim": "kasa"
+        },
+        "0 dB": {
+          "ses": "kasa",
+          "goruntu": null,
+          "birlesim": "kasa"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        }
+      },
+      "yeni_gorsel_skorlar": {
+        "masa": 0.6578524112701416,
+        "kasa": 0.683514416217804,
+        "kalem": 0.6205214262008667
+      },
+      "onceki_tahminler": {
+        "temiz": {
+          "ses": "kasa",
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "+10 dB": {
+          "ses": "kasa",
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "0 dB": {
+          "ses": "kasa",
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        }
+      }
+    },
+    {
+      "klip": "S08_09",
+      "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.28.17.mp4",
+      "sha256": "4eb929f10378aa7420eedf63d8ad1670999568f8f6039f6f3dbcdbb542be4b08",
+      "referans_cumle": "Az önce gördüğüm şey bir kalem.",
+      "referans_sozcuk": "kalem",
+      "beklenen": "kalem",
+      "whisper_small_temiz": "Az önce gördüğüm şey bir kalem.",
+      "ctc_dokum": "az önce gördüğüm şey bir kalem",
+      "aralik_ms": [
+        1540,
+        1920
+      ],
+      "sure_ms": 2129,
+      "hedef_harf_log_olasiliklari": [
+        -0.01,
+        -0.04,
+        -0.14,
+        -0.08,
+        -0.12
+      ],
+      "gorsel_skorlar": {
+        "masa": 0.5820159316062927,
+        "kasa": 0.6274221539497375,
+        "kalem": 0.7740178108215332
+      },
+      "gorsel_tahmin": "kalem",
+      "dokumler": {
+        "temiz": "Az önce gördüğüm şeyin bir kalem",
+        "+10 dB": "Az önce bir şey bir kalan.",
+        "0 dB": "Alimde bir şeyim şeyimde hiç kalim.",
+        "-5 dB": "-Aminin birbiri bir şey mi içecek miyim? -Aminin birbiri bir şey mi içecek miyim?",
+        "susturulmus": "Az önce gördüğüm şeyin bir..."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": null,
+          "birlesim": "kalem"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        }
+      },
+      "yeni_gorsel_skorlar": {
+        "masa": 0.5820159316062927,
+        "kasa": 0.6274221539497375,
+        "kalem": 0.7740178108215332
+      },
+      "onceki_tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem"
+        }
+      }
+    },
+    {
+      "klip": "S08_10",
+      "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.28.37.mp4",
+      "sha256": "fb6c366c43f1aba1ad9d38a88d6a30a16fde22ea6a1f87405f3674b572408a1c",
+      "referans_cumle": "Az önce gördüğüm şey bir maşa.",
+      "referans_sozcuk": "maşa",
+      "beklenen": null,
+      "whisper_small_temiz": "az önce gördüğüm şey bir maşa",
+      "ctc_dokum": "az önce gördüğüm şeyi bir maşa",
+      "aralik_ms": [
+        1700,
+        2060
+      ],
+      "sure_ms": 2234,
+      "hedef_harf_log_olasiliklari": [
+        -0.0,
+        -0.0,
+        -0.02,
+        -0.0
+      ],
+      "gorsel_skorlar": {
+        "masa": 0.6650800108909607,
+        "kasa": 0.608893871307373,
+        "kalem": 0.588791012763977
+      },
+      "gorsel_tahmin": "masa",
+      "dokumler": {
+        "temiz": "az önce gördüğüm şeyi bir maşa",
+        "+10 dB": "Aslında gördüğüm şeyin bir maşallah.",
+        "0 dB": "Aslında bir şeyimde başlıyor.",
+        "-5 dB": "Aslında bir şey yok mu?",
+        "susturulmus": "Aslında gördüğüm şeyi bir..."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        }
+      },
+      "yeni_gorsel_skorlar": {
+        "masa": 0.6650800108909607,
+        "kasa": 0.608893871307373,
+        "kalem": 0.588791012763977
+      },
+      "onceki_tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa"
+        }
+      }
+    },
+    {
+      "klip": "S08_11",
+      "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.28.50.mp4",
+      "sha256": "8b253158178835eb0ec83e67fee1e6309a21ca59b513bde643d3fc1e2dfe52e0",
+      "referans_cumle": "Az önce gördüğüm şey bir kaza.",
+      "referans_sozcuk": "kaza",
+      "beklenen": null,
+      "whisper_small_temiz": "Az önce gördüğüm şey bir kaza.",
+      "ctc_dokum": "az önce gördüğüm şey bir kaza",
+      "aralik_ms": [
+        1840,
+        2160
+      ],
+      "sure_ms": 2533,
+      "hedef_harf_log_olasiliklari": [
+        -0.0,
+        -0.24,
+        -0.0,
+        -0.01
+      ],
+      "gorsel_skorlar": {
+        "masa": 0.7720232009887695,
+        "kasa": 0.7932543158531189,
+        "kalem": 0.6787793636322021
+      },
+      "gorsel_tahmin": "kasa",
+      "dokumler": {
+        "temiz": "Az önce gördüğüm şeyin bir kaza.",
+        "+10 dB": "Az önce gördüğüm şeyin bir kaza.",
+        "0 dB": "Azimcik'e abim şimdik kazet.",
+        "-5 dB": "Açıncı bir adını içine kaza.",
+        "susturulmus": "Az önce gördüğüm şeye iyi bir"
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        }
+      },
+      "yeni_gorsel_skorlar": {
+        "masa": 0.7720232009887695,
+        "kasa": 0.7932543158531189,
+        "kalem": 0.6787793636322021
+      },
+      "onceki_tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        }
+      }
+    },
+    {
+      "klip": "S08_12",
+      "dosya": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.29.03.mp4",
+      "sha256": "d76746ede2a01e281c42adacf9d3990ac3faf16c835ada9a427b7ee264123787",
+      "referans_cumle": "Az önce gördüğüm şey bir kale.",
+      "referans_sozcuk": "kale",
+      "beklenen": null,
+      "whisper_small_temiz": "Alınca gördüğüm şeyi bir kale.",
+      "ctc_dokum": "az önce gördüğüm şey bir kale",
+      "aralik_ms": [
+        1640,
+        1940
+      ],
+      "sure_ms": 2287,
+      "hedef_harf_log_olasiliklari": [
+        -0.01,
+        -0.05,
+        -0.0,
+        -0.06
+      ],
+      "gorsel_skorlar": {
+        "masa": 0.7815274000167847,
+        "kasa": 0.8230812549591064,
+        "kalem": 0.80206298828125
+      },
+      "gorsel_tahmin": "kasa",
+      "dokumler": {
+        "temiz": "Alınca gördüğüm şeyi bir kalem",
+        "+10 dB": "Alıncı gördüğüm şeyin bir kalem.",
+        "0 dB": "Ayrıca bir şeyim için bir kıl.",
+        "-5 dB": "Ağzını bilirler, hiç iyi bir şey.",
+        "susturulmus": "Alınca gördüğüm şeyi bir..."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": null,
+          "birlesim": "kalem"
+        },
+        "+10 dB": {
+          "ses": "kalem",
+          "goruntu": null,
+          "birlesim": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": null,
+          "birlesim": null
+        }
+      },
+      "yeni_gorsel_skorlar": {
+        "masa": 0.7815274000167847,
+        "kasa": 0.8230812549591064,
+        "kalem": 0.80206298828125
+      },
+      "onceki_tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": "kasa",
+          "birlesim": "kalem"
+        },
+        "+10 dB": {
+          "ses": "kalem",
+          "goruntu": "kasa",
+          "birlesim": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa"
+        }
+      }
+    }
+  ]
+}

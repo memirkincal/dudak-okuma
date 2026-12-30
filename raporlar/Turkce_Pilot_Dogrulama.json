@@ -1,0 +1,2390 @@
+{
+  "siniflar": [
+    "masa",
+    "kasa",
+    "kalem"
+  ],
+  "matris_son_sutun": "çekimser",
+  "klip_sayisi": 24,
+  "etiket_kontrolu": {
+    "otomatik_uyum": 18,
+    "konusmaci_teyidi_var_asr_farkli": 2,
+    "tek_model_destegi": 4
+  },
+  "ses_modeli": "ggml-base-q5_1.bin",
+  "etiket_capraz_kontrol_modeli": "ggml-small-q5_1.bin",
+  "bolumleme": "Her turda bir konuşmacı dışarıda. Dosya adı/katalog beklenen etiket.",
+  "ses_isleme": "Whisper tüm cümleyi alır. Beyaz gürültü tüm cümleye eklenir; SNR hedef pencerede ayarlanır.",
+  "goruntu_isleme": "Auto-AVSR yalnız kayıtlı aday pencereyi alır. Görsel sınıf merkezleri diğer konuşmacılardan.",
+  "birlesim": "Tek hedef tanınmışsa ses tahmini, aksi halde görüntü tahmini.",
+  "sonuclar": {
+    "temiz": {
+      "ses": {
+        "dogru": 18,
+        "toplam": 24,
+        "cekimsiz": 5,
+        "makro_f1": 0.8222222222222223,
+        "karisiklik_matrisi": [
+          [
+            6,
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            4,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 9,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.3333333333333333,
+        "karisiklik_matrisi": [
+          [
+            0,
+            7,
+            1,
+            0
+          ],
+          [
+            4,
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 19,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.7851851851851852,
+        "karisiklik_matrisi": [
+          [
+            6,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            5,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ]
+        ]
+      },
+      "ses_ve_egitim_cogunlugu": {
+        "dogru": 18,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.7428571428571429,
+        "karisiklik_matrisi": [
+          [
+            6,
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            4,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ]
+        ]
+      }
+    },
+    "+10 dB": {
+      "ses": {
+        "dogru": 8,
+        "toplam": 24,
+        "cekimsiz": 16,
+        "makro_f1": 0.4638176638176638,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            1,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            5,
+            3
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 9,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.3333333333333333,
+        "karisiklik_matrisi": [
+          [
+            0,
+            7,
+            1,
+            0
+          ],
+          [
+            4,
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 13,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.5082658569500674,
+        "karisiklik_matrisi": [
+          [
+            2,
+            5,
+            1,
+            0
+          ],
+          [
+            3,
+            3,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ]
+        ]
+      },
+      "ses_ve_egitim_cogunlugu": {
+        "dogru": 11,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.3913154533844189,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ]
+        ]
+      }
+    },
+    "0 dB": {
+      "ses": {
+        "dogru": 1,
+        "toplam": 24,
+        "cekimsiz": 23,
+        "makro_f1": 0.07407407407407407,
+        "karisiklik_matrisi": [
+          [
+            1,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 9,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.3333333333333333,
+        "karisiklik_matrisi": [
+          [
+            0,
+            7,
+            1,
+            0
+          ],
+          [
+            4,
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 10,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.3889726830903302,
+        "karisiklik_matrisi": [
+          [
+            1,
+            6,
+            1,
+            0
+          ],
+          [
+            4,
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            0
+          ]
+        ]
+      },
+      "ses_ve_egitim_cogunlugu": {
+        "dogru": 9,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.24611708482676223,
+        "karisiklik_matrisi": [
+          [
+            1,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ]
+        ]
+      }
+    },
+    "-5 dB": {
+      "ses": {
+        "dogru": 0,
+        "toplam": 24,
+        "cekimsiz": 24,
+        "makro_f1": 0.0,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            8
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 9,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.3333333333333333,
+        "karisiklik_matrisi": [
+          [
+            0,
+            7,
+            1,
+            0
+          ],
+          [
+            4,
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 9,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.3333333333333333,
+        "karisiklik_matrisi": [
+          [
+            0,
+            7,
+            1,
+            0
+          ],
+          [
+            4,
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            0
+          ]
+        ]
+      },
+      "ses_ve_egitim_cogunlugu": {
+        "dogru": 8,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.16666666666666666,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ]
+        ]
+      }
+    },
+    "susturulmus": {
+      "ses": {
+        "dogru": 6,
+        "toplam": 24,
+        "cekimsiz": 18,
+        "makro_f1": 0.3892255892255892,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            3,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            1,
+            7
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 9,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.3333333333333333,
+        "karisiklik_matrisi": [
+          [
+            0,
+            7,
+            1,
+            0
+          ],
+          [
+            4,
+            2,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 14,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.555723143958438,
+        "karisiklik_matrisi": [
+          [
+            2,
+            5,
+            1,
+            0
+          ],
+          [
+            3,
+            4,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ]
+        ]
+      },
+      "ses_ve_egitim_cogunlugu": {
+        "dogru": 13,
+        "toplam": 24,
+        "cekimsiz": 0,
+        "makro_f1": 0.5126823793490459,
+        "karisiklik_matrisi": [
+          [
+            2,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            3,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "konusmaci_sonuclari_0db": {
+    "S01": {
+      "ses": {
+        "dogru": 0,
+        "toplam": 6,
+        "cekimsiz": 6,
+        "makro_f1": 0.0,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 2,
+        "toplam": 6,
+        "cekimsiz": 0,
+        "makro_f1": 0.3333333333333333,
+        "karisiklik_matrisi": [
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 2,
+        "toplam": 6,
+        "cekimsiz": 0,
+        "makro_f1": 0.3333333333333333,
+        "karisiklik_matrisi": [
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "ses_ve_egitim_cogunlugu": {
+        "dogru": 2,
+        "toplam": 6,
+        "cekimsiz": 0,
+        "makro_f1": 0.16666666666666666,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    "S02": {
+      "ses": {
+        "dogru": 1,
+        "toplam": 6,
+        "cekimsiz": 5,
+        "makro_f1": 0.2222222222222222,
+        "karisiklik_matrisi": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 2,
+        "toplam": 6,
+        "cekimsiz": 0,
+        "makro_f1": 0.2222222222222222,
+        "karisiklik_matrisi": [
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 3,
+        "toplam": 6,
+        "cekimsiz": 0,
+        "makro_f1": 0.4444444444444444,
+        "karisiklik_matrisi": [
+          [
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "ses_ve_egitim_cogunlugu": {
+        "dogru": 3,
+        "toplam": 6,
+        "cekimsiz": 0,
+        "makro_f1": 0.41269841269841273,
+        "karisiklik_matrisi": [
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    "S03": {
+      "ses": {
+        "dogru": 0,
+        "toplam": 6,
+        "cekimsiz": 6,
+        "makro_f1": 0.0,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 3,
+        "toplam": 6,
+        "cekimsiz": 0,
+        "makro_f1": 0.38888888888888884,
+        "karisiklik_matrisi": [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 3,
+        "toplam": 6,
+        "cekimsiz": 0,
+        "makro_f1": 0.38888888888888884,
+        "karisiklik_matrisi": [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      "ses_ve_egitim_cogunlugu": {
+        "dogru": 2,
+        "toplam": 6,
+        "cekimsiz": 0,
+        "makro_f1": 0.16666666666666666,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    "S04": {
+      "ses": {
+        "dogru": 0,
+        "toplam": 6,
+        "cekimsiz": 6,
+        "makro_f1": 0.0,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "goruntu": {
+        "dogru": 2,
+        "toplam": 6,
+        "cekimsiz": 0,
+        "makro_f1": 0.3333333333333333,
+        "karisiklik_matrisi": [
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "birlesim": {
+        "dogru": 2,
+        "toplam": 6,
+        "cekimsiz": 0,
+        "makro_f1": 0.3333333333333333,
+        "karisiklik_matrisi": [
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "ses_ve_egitim_cogunlugu": {
+        "dogru": 2,
+        "toplam": 6,
+        "cekimsiz": 0,
+        "makro_f1": 0.16666666666666666,
+        "karisiklik_matrisi": [
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "klipler": [
+    {
+      "klip": "S01_kalem_01",
+      "konusmaci": "S01",
+      "beklenen": "kalem",
+      "sha256": "9629113733034ce7c9259a72e2eae0752227b2ed89ef83cf4a130992015bf13b",
+      "dosya": "veri\\turkce\\ham\\S01\\S01_kalem_01.mp4",
+      "aralik_ms": [
+        1650,
+        2480
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Şurada bir kalem var.",
+      "ikinci_model_hedef_araligi_ms": [
+        1650,
+        2480
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Şurada bir kalem var.",
+        "+10 dB": "10 dolar daha kalanlar.",
+        "0 dB": "Sıvı ve buçuk halamda.",
+        "-5 dB": "Sıvırırız.",
+        "susturulmus": "Şişt! Demir!"
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S01_kalem_02",
+      "konusmaci": "S01",
+      "beklenen": "kalem",
+      "sha256": "9cd63dadcd48c9e16c3bc2d2ee95cc5868ab3d51cfe180c9f0dafbc734bceda3",
+      "dosya": "veri\\turkce\\ham\\S01\\S01_kalem_02.mp4",
+      "aralik_ms": [
+        1900,
+        2680
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Çantamda bir kalem bollum.",
+      "ikinci_model_hedef_araligi_ms": [
+        2060,
+        2920
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Çandamda bir kalem boğulum.",
+        "+10 dB": "çantamda bir kalan boğulun.",
+        "0 dB": "Anlamadık karandığı.",
+        "-5 dB": "Anlamadık karan bir şey.",
+        "susturulmus": "Çalan boğulum."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S01_kasa_01",
+      "konusmaci": "S01",
+      "beklenen": "kasa",
+      "sha256": "025ad2128a9c2de09630fc3a319e940750d9e3c8465169a228e5b88c9f4594cb",
+      "dosya": "veri\\turkce\\ham\\S01\\S01_kasa_01.mp4",
+      "aralik_ms": [
+        1270,
+        1620
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Şurada bir kasa var.",
+      "ikinci_model_hedef_araligi_ms": [
+        1270,
+        1620
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Şurada bir kasa var",
+        "+10 dB": "Şükürle bir kısavol.",
+        "0 dB": "Sizi ödülük yapalım.",
+        "-5 dB": "Tüm evi bir şey yapalım.",
+        "susturulmus": "Bir kasa var."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kasa",
+          "goruntu": "masa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kasa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": "kasa",
+          "goruntu": "masa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kasa"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S01_kasa_02",
+      "konusmaci": "S01",
+      "beklenen": "kasa",
+      "sha256": "da3179677bec9a03416681a03dff6fcfccac54214fcb3cf38bd66cd562059e67",
+      "dosya": "veri\\turkce\\ham\\S01\\S01_kasa_02.mp4",
+      "aralik_ms": [
+        2230,
+        3060
+      ],
+      "aralik_kaynagi": "gorsel_kontrol_adayi",
+      "temiz_dokum_ikinci_model": "tezgahın yanında bir masa duruyor.",
+      "ikinci_model_hedef_araligi_ms": null,
+      "konusmaci_teyidi": true,
+      "etiket_kontrolu": "konusmaci_teyidi_var_asr_farkli",
+      "dokumler": {
+        "temiz": "Tez yöhen yanında bir masa duruyor.",
+        "+10 dB": "Hediye, hemen ben birim asabıdır.",
+        "0 dB": "Hemen ben bilirim, ben bilirim.",
+        "-5 dB": "(şahın kısırtısı)",
+        "susturulmus": "Tez yohayın."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "masa",
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "masa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "ikinci_model_aralik_vermedi"
+    },
+    {
+      "klip": "S01_masa_01",
+      "konusmaci": "S01",
+      "beklenen": "masa",
+      "sha256": "efbe43a0689b1b2c7b6b6dfbe09452aa7fba6947b005ada4f9b615bd4b333293",
+      "dosya": "veri\\turkce\\ham\\S01\\S01_masa_01.mp4",
+      "aralik_ms": [
+        1460,
+        1590
+      ],
+      "aralik_kaynagi": "baglamli_otomatik_aday",
+      "temiz_dokum_ikinci_model": "Şurada bir masa var.",
+      "ikinci_model_hedef_araligi_ms": [
+        1480,
+        1770
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "tek_model_destegi",
+      "dokumler": {
+        "temiz": "Şurada bir masavar.",
+        "+10 dB": "Şurada bir masal var.",
+        "0 dB": "Şurada bir masalat.",
+        "-5 dB": "Bu da bir masal var.",
+        "susturulmus": "Tura da bir masa var."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": "masa",
+          "goruntu": "kasa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "masa"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S01_masa_02",
+      "konusmaci": "S01",
+      "beklenen": "masa",
+      "sha256": "f718a8c5443c9c87edaef4e4f82756b73e501d66ff5b5fc48df180bf0e7f9b4c",
+      "dosya": "veri\\turkce\\ham\\S01\\S01_masa_02.mp4",
+      "aralik_ms": [
+        2540,
+        3050
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Odunun ortasında bir masa duruyor.",
+      "ikinci_model_hedef_araligi_ms": [
+        2150,
+        2540
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Odu'nun ortasında bir masa duruyor.",
+        "+10 dB": "O dolu mu bu sonuna bir mal haberi var.",
+        "0 dB": "O dönemde birin altı biri var.",
+        "-5 dB": "(şahıncağın içme sesi)",
+        "susturulmus": "Odunun ortasında bir bakıyor."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "masa",
+          "goruntu": "kasa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "masa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusmuyor"
+    },
+    {
+      "klip": "S02_kalem_01",
+      "konusmaci": "S02",
+      "beklenen": "kalem",
+      "sha256": "bdb98d3cd4e584b361d8d637d5fa2bb87a08294880aed3d6bb8efa42aa5c325a",
+      "dosya": "veri\\turkce\\ham\\S02\\S02_kalem_01.mp4",
+      "aralik_ms": [
+        1980,
+        2820
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Şurada bir kalem var.",
+      "ikinci_model_hedef_araligi_ms": [
+        2930,
+        4110
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Şurada bir kalem var.",
+        "+10 dB": "Şurada bir kalem var.",
+        "0 dB": "Sıraba dik halam var.",
+        "-5 dB": "(şahın çalar) Sizi obeliz karanma.",
+        "susturulmus": "Lam marşı."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusmuyor"
+    },
+    {
+      "klip": "S02_kalem_02",
+      "konusmaci": "S02",
+      "beklenen": "kalem",
+      "sha256": "7040a9228f4b2186529e2c81a467b9289943a63c348f738e2a45e65f5b1971a2",
+      "dosya": "veri\\turkce\\ham\\S02\\S02_kalem_02.mp4",
+      "aralik_ms": [
+        1560,
+        2210
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Çantamda bir kalem buldum.",
+      "ikinci_model_hedef_araligi_ms": [
+        1560,
+        2210
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Çantamda bir kalem buldum.",
+        "+10 dB": "çantamda bir talam bulduk",
+        "0 dB": "Tam tam da bir halam bozur.",
+        "-5 dB": "Tamam, tamam. Hadi bakalım.",
+        "susturulmus": "Çalınçı falan buldum."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S02_kasa_01",
+      "konusmaci": "S02",
+      "beklenen": "kasa",
+      "sha256": "a5584e7ab343dd1782ded504088467c15b97e6682a5d2f3f3c4c4cb94725e81e",
+      "dosya": "veri\\turkce\\ham\\S02\\S02_kasa_01.mp4",
+      "aralik_ms": [
+        2330,
+        3250
+      ],
+      "aralik_kaynagi": "baglamli_otomatik_aday",
+      "temiz_dokum_ikinci_model": "Şurada bir kasa var.",
+      "ikinci_model_hedef_araligi_ms": [
+        1980,
+        2740
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "tek_model_destegi",
+      "dokumler": {
+        "temiz": "Şurada bir kasavar.",
+        "+10 dB": "Şurada bir kasalar.",
+        "0 dB": "Şurada bir çıcağı var.",
+        "-5 dB": "(şahıncağın içme sesi) Sıraba lütfen alayım.",
+        "susturulmus": "Şuralı..."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S02_kasa_02",
+      "konusmaci": "S02",
+      "beklenen": "kasa",
+      "sha256": "9d0e576f99a69a5aa972b78ff7ca3f8b6e77b15bf06c7d226b1963d2f21538ee",
+      "dosya": "veri\\turkce\\ham\\S02\\S02_kasa_02.mp4",
+      "aralik_ms": [
+        2130,
+        2740
+      ],
+      "aralik_kaynagi": "gorsel_kontrol_adayi",
+      "temiz_dokum_ikinci_model": "Tezgahın yanında bir kasa duruyor.",
+      "ikinci_model_hedef_araligi_ms": [
+        3400,
+        3880
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "tek_model_destegi",
+      "dokumler": {
+        "temiz": "Teziyahın yanında bir kasadırıyor.",
+        "+10 dB": "Hıh!",
+        "0 dB": "Yüz.",
+        "-5 dB": "Bu... Bu ne? Bu ne? Bu ne? Bu ne? Bu ne?",
+        "susturulmus": "Tevye... ...kasa duruyor."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": "kasa",
+          "goruntu": "kalem",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kasa"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusmuyor"
+    },
+    {
+      "klip": "S02_masa_01",
+      "konusmaci": "S02",
+      "beklenen": "masa",
+      "sha256": "394365fb979c4605b71bf52ae041dff5bda64d1ea620acdf601a7e6fa2b55f87",
+      "dosya": "veri\\turkce\\ham\\S02\\S02_masa_01.mp4",
+      "aralik_ms": [
+        970,
+        1380
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Şurada bir masa var.",
+      "ikinci_model_hedef_araligi_ms": [
+        2580,
+        3420
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Şurada bir masa var.",
+        "+10 dB": "Şurada bir masa var.",
+        "0 dB": "Şurada bir masa var.",
+        "-5 dB": "Şurada bir masavar.",
+        "susturulmus": "Şurada bir masa var. Şurada bir masa var."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "masa",
+          "goruntu": "kasa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "masa"
+        },
+        "+10 dB": {
+          "ses": "masa",
+          "goruntu": "kasa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "masa"
+        },
+        "0 dB": {
+          "ses": "masa",
+          "goruntu": "kasa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "masa"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": "masa",
+          "goruntu": "kasa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "masa"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusmuyor"
+    },
+    {
+      "klip": "S02_masa_02",
+      "konusmaci": "S02",
+      "beklenen": "masa",
+      "sha256": "24974ad1b0d0e7011d3aac4e74ecb745f70cec01a675462747e793bd84b46bb9",
+      "dosya": "veri\\turkce\\ham\\S02\\S02_masa_02.mp4",
+      "aralik_ms": [
+        2220,
+        2850
+      ],
+      "aralik_kaynagi": "gorsel_kontrol_adayi",
+      "temiz_dokum_ikinci_model": "Odanın ortasında bir masa duruyor.",
+      "ikinci_model_hedef_araligi_ms": [
+        3740,
+        4490
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "tek_model_destegi",
+      "dokumler": {
+        "temiz": "Adanın ortasında bir masada bir ağır.",
+        "+10 dB": "O da da mu otosunda bir masada bulur.",
+        "0 dB": "O zaman o da sünnetli bir noktada geliyor.",
+        "-5 dB": "(şahın çalar) (şahın çalar)",
+        "susturulmus": "-Dıştılar, bir mesajı. -Dıştılar."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusmuyor"
+    },
+    {
+      "klip": "S03_kalem_01",
+      "konusmaci": "S03",
+      "beklenen": "kalem",
+      "sha256": "9b5b7e2e6837d7b5ea69833469e0db37d9a11a06c27ad82b8f090edce9584575",
+      "dosya": "veri\\turkce\\ham\\S03\\S03_kalem_01.mp4",
+      "aralik_ms": [
+        1100,
+        1650
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Şurada bir kalem var.",
+      "ikinci_model_hedef_araligi_ms": [
+        1100,
+        1650
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Şurada bir kalem var.",
+        "+10 dB": "Şurada bir kalem var.",
+        "0 dB": "Ruhu da bir halam var.",
+        "-5 dB": "O da bir halam var.",
+        "susturulmus": "Şurada bir şey var."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S03_kalem_02",
+      "konusmaci": "S03",
+      "beklenen": "kalem",
+      "sha256": "e59cb256995932f71e2b9fdc249d3814318981a0ee18fd882bc571092ccabe30",
+      "dosya": "veri\\turkce\\ham\\S03\\S03_kalem_02.mp4",
+      "aralik_ms": [
+        1030,
+        1430
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "çantamda bir kalem buldum",
+      "ikinci_model_hedef_araligi_ms": [
+        1030,
+        1430
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "çantamda bir kalem buldum",
+        "+10 dB": "çantamda bir kalem buldum",
+        "0 dB": "Tanrıdık kalan boynum.",
+        "-5 dB": "ve onları alamayın.",
+        "susturulmus": "çantam kalem buldum"
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": "kasa",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": "kalem",
+          "goruntu": "kasa",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": "kalem",
+          "goruntu": "kasa",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S03_kasa_01",
+      "konusmaci": "S03",
+      "beklenen": "kasa",
+      "sha256": "55659c5f608d20cc78f32ab8b8222a1af37b22985e143d42e109ea170dd3606d",
+      "dosya": "veri\\turkce\\ham\\S03\\S03_kasa_01.mp4",
+      "aralik_ms": [
+        1160,
+        1610
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Şurada bir kasa var.",
+      "ikinci_model_hedef_araligi_ms": [
+        1160,
+        1610
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Şurada bir kasa var",
+        "+10 dB": "Sıvada bir kasava",
+        "0 dB": "Yardabil kata laf.",
+        "-5 dB": "Yardabil kastama.",
+        "susturulmus": "Şural kasa var."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kasa",
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kasa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": "kasa",
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kasa"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S03_kasa_02",
+      "konusmaci": "S03",
+      "beklenen": "kasa",
+      "sha256": "9ee81e73591e790dc348c26ca61447e34702acdfc7aafc3da732e5d1509aa411",
+      "dosya": "veri\\turkce\\ham\\S03\\S03_kasa_02.mp4",
+      "aralik_ms": [
+        1720,
+        2020
+      ],
+      "aralik_kaynagi": "gorsel_kontrol_adayi",
+      "temiz_dokum_ikinci_model": "Tezgahın yanında bir masu duruyor.",
+      "ikinci_model_hedef_araligi_ms": null,
+      "konusmaci_teyidi": true,
+      "etiket_kontrolu": "konusmaci_teyidi_var_asr_farkli",
+      "dokumler": {
+        "temiz": "Tezgahın yanında bir masu duruyor.",
+        "+10 dB": "Tezgahın yanında bir masu duruyoruz.",
+        "0 dB": "Teyze yanına da bir makut buriyon.",
+        "-5 dB": "Eşkâhın ben böyle bir noktasını bile...",
+        "susturulmus": "Tezgahın yanında bir su duruyor."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "ikinci_model_aralik_vermedi"
+    },
+    {
+      "klip": "S03_masa_01",
+      "konusmaci": "S03",
+      "beklenen": "masa",
+      "sha256": "2129e302177eaca6fbf7245bfdf76c8a05193235dd3e222666ead6c823f34c15",
+      "dosya": "veri\\turkce\\ham\\S03\\S03_masa_01.mp4",
+      "aralik_ms": [
+        1160,
+        1630
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Şurada bir masa var.",
+      "ikinci_model_hedef_araligi_ms": [
+        1160,
+        1630
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Şurada bir masa var.",
+        "+10 dB": "Saba da bir masaba.",
+        "0 dB": "çabarını birim aç baba.",
+        "-5 dB": "Sıvabalığı birini başlamak.",
+        "susturulmus": "Şuraya başlamak için."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "masa",
+          "goruntu": "kalem",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "masa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S03_masa_02",
+      "konusmaci": "S03",
+      "beklenen": "masa",
+      "sha256": "abb8e123527885eb75b7ad76c8f223fa68eb1f70f4eb8f3aeb77e55ff56bee73",
+      "dosya": "veri\\turkce\\ham\\S03\\S03_masa_02.mp4",
+      "aralik_ms": [
+        1900,
+        2280
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Ozanın ortasında bir masa duruyor.",
+      "ikinci_model_hedef_araligi_ms": [
+        1900,
+        2280
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Ozanın ortasında bir masa duruyor.",
+        "+10 dB": "Odağının ortasında bir masa duruyor.",
+        "0 dB": "O da ona oksınlar bir masadur ya.",
+        "-5 dB": "O da o da o da sınarjiyi makyaz ediyor.",
+        "susturulmus": "Ozan'ın ortasında bir masalıyor."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "masa",
+          "goruntu": "kasa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "masa"
+        },
+        "+10 dB": {
+          "ses": "masa",
+          "goruntu": "kasa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "masa"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S04_kalem_01",
+      "konusmaci": "S04",
+      "beklenen": "kalem",
+      "sha256": "4a6aa8592212dfcac803a5705e63a2bd2b9be20a406f91d77eb3706db38094e3",
+      "dosya": "veri\\turkce\\ham\\S04\\S04_kalem_01.mp4",
+      "aralik_ms": [
+        1130,
+        1610
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Şurada bir kalem var.",
+      "ikinci_model_hedef_araligi_ms": [
+        1130,
+        1610
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Şurada bir kalem var.",
+        "+10 dB": "Kıradığı bir kalem var",
+        "0 dB": "Yorulda bir karın var.",
+        "-5 dB": "Bu arada biz kanınla.",
+        "susturulmus": "Şurada bir k..."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S04_kalem_02",
+      "konusmaci": "S04",
+      "beklenen": "kalem",
+      "sha256": "6d307143f7b587890b98fe2d8797eb354265afdc0b42dc1e0f762a62f9a65ef7",
+      "dosya": "veri\\turkce\\ham\\S04\\S04_kalem_02.mp4",
+      "aralik_ms": [
+        1030,
+        1460
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Çantamda bir kalem buldum.",
+      "ikinci_model_hedef_araligi_ms": [
+        1030,
+        1460
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Şantamda bir kalem buldum",
+        "+10 dB": "Yantamı da bir kalem buldum.",
+        "0 dB": "ve tam bir bir kalan bir bir.",
+        "-5 dB": "En tanrıdık saran bir şey.",
+        "susturulmus": "Şantam da bir şey buldum."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "+10 dB": {
+          "ses": "kalem",
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kalem",
+          "birlesim": "kalem",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S04_kasa_01",
+      "konusmaci": "S04",
+      "beklenen": "kasa",
+      "sha256": "783ba342d08e46c051e2ca6e29b78e682f697c8709f03b90708385facd9b579a",
+      "dosya": "veri\\turkce\\ham\\S04\\S04_kasa_01.mp4",
+      "aralik_ms": [
+        1170,
+        1580
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Şurada bir kasa var.",
+      "ikinci_model_hedef_araligi_ms": [
+        1170,
+        1580
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Şurada bir kasa var.",
+        "+10 dB": "Bırak da bir kasalar.",
+        "0 dB": "Bırak da bir kasala.",
+        "-5 dB": "Bırakın, ben sana.",
+        "susturulmus": "Şurada bir k..."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kasa",
+          "goruntu": "masa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kasa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S04_kasa_02",
+      "konusmaci": "S04",
+      "beklenen": "kasa",
+      "sha256": "95df18811d96e5d54db746e2724e05814d75ae1eee8d1086d560cb3d81494f1f",
+      "dosya": "veri\\turkce\\ham\\S04\\S04_kasa_02.mp4",
+      "aralik_ms": [
+        1660,
+        1980
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Tezgahın yanında bir kasa duruyor.",
+      "ikinci_model_hedef_araligi_ms": [
+        1900,
+        2270
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Tez yiyen yanında bir kasa duruyor.",
+        "+10 dB": "Eziğenye alınadığı kasa duruyor.",
+        "0 dB": "Beydiği anlayalım da bir kasajı bir yol.",
+        "-5 dB": "Bir yanağın nefesine gidiyor.",
+        "susturulmus": "Tez yiyen yanında bir kapı duruyor."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "kasa",
+          "goruntu": "masa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kasa"
+        },
+        "+10 dB": {
+          "ses": "kasa",
+          "goruntu": "masa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kasa"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "masa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S04_masa_01",
+      "konusmaci": "S04",
+      "beklenen": "masa",
+      "sha256": "edf325eb8b8909310eaf0628cfff79826b88e0379ab54da1ca2870d65ff8fcd5",
+      "dosya": "veri\\turkce\\ham\\S04\\S04_masa_01.mp4",
+      "aralik_ms": [
+        820,
+        1180
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "Bir masa var.",
+      "ikinci_model_hedef_araligi_ms": [
+        400,
+        860
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "da bir masa var",
+        "+10 dB": "Avir masalar.",
+        "0 dB": "Oyun maçoluk.",
+        "-5 dB": "Oyun da sonra...",
+        "susturulmus": "da bir masal tut."
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "masa",
+          "goruntu": "kasa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "masa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    },
+    {
+      "klip": "S04_masa_02",
+      "konusmaci": "S04",
+      "beklenen": "masa",
+      "sha256": "d2eee4fd95a8b4624bd267683c0a1b71a7825b1fb73f253e868ff8d9da7be8e0",
+      "dosya": "veri\\turkce\\ham\\S04\\S04_masa_02.mp4",
+      "aralik_ms": [
+        1160,
+        1610
+      ],
+      "aralik_kaynagi": "otomatik_aday",
+      "temiz_dokum_ikinci_model": "ortasından masa var",
+      "ikinci_model_hedef_araligi_ms": [
+        1450,
+        1800
+      ],
+      "konusmaci_teyidi": false,
+      "etiket_kontrolu": "otomatik_uyum",
+      "dokumler": {
+        "temiz": "Ortizinden masa var",
+        "+10 dB": "Otezin nam masaya baş.",
+        "0 dB": "Ertuğrul'un başına bak.",
+        "-5 dB": "Şuradan bakarız.",
+        "susturulmus": "Ortizinden mu?"
+      },
+      "tahminler": {
+        "temiz": {
+          "ses": "masa",
+          "goruntu": "kasa",
+          "birlesim": "masa",
+          "ses_ve_egitim_cogunlugu": "masa"
+        },
+        "+10 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "0 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "-5 dB": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        },
+        "susturulmus": {
+          "ses": null,
+          "goruntu": "kasa",
+          "birlesim": "kasa",
+          "ses_ve_egitim_cogunlugu": "kalem"
+        }
+      },
+      "zaman_kontrolu": "araliklar_ortusuyor"
+    }
+  ]
+}

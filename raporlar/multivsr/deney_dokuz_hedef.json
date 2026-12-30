@@ -1,0 +1,849 @@
+{
+  "esik": -0.9127135872840881,
+  "hedefler": [
+    "masa",
+    "kasa",
+    "kalem",
+    "selam",
+    "merhaba",
+    "günaydın",
+    "hoş geldiniz",
+    "özür dilerim",
+    "teşekkür ederim"
+  ],
+  "metrik": {
+    "dogrulama": {
+      "uc_hedef_eski": {
+        "hedef_dogru": 3,
+        "hedef_sayisi": 22,
+        "yanlis_alarm": 0,
+        "negatif_sayisi": 7,
+        "yanlis_kelime": 0
+      },
+      "dokuz_hedef": {
+        "hedef_dogru": 11,
+        "hedef_sayisi": 22,
+        "yanlis_alarm": 0,
+        "negatif_sayisi": 7,
+        "yanlis_kelime": 3
+      }
+    },
+    "test": {
+      "uc_hedef_eski": {
+        "hedef_dogru": 5,
+        "hedef_sayisi": 6,
+        "yanlis_alarm": 1,
+        "negatif_sayisi": 6,
+        "yanlis_kelime": 1
+      },
+      "dokuz_hedef": {
+        "hedef_dogru": 3,
+        "hedef_sayisi": 6,
+        "yanlis_alarm": 2,
+        "negatif_sayisi": 6,
+        "yanlis_kelime": 0
+      }
+    },
+    "test_berkol": {
+      "uc_hedef_eski": {
+        "hedef_dogru": 0,
+        "hedef_sayisi": 17,
+        "yanlis_alarm": 0,
+        "negatif_sayisi": 0,
+        "yanlis_kelime": 0
+      },
+      "dokuz_hedef": {
+        "hedef_dogru": 9,
+        "hedef_sayisi": 17,
+        "yanlis_alarm": 0,
+        "negatif_sayisi": 0,
+        "yanlis_kelime": 1
+      }
+    }
+  },
+  "klipler": {
+    "dogrulama": [
+      {
+        "klip": "S04_kalem_01",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_kalem_01.mp4",
+        "sha256": "4a6aa8592212dfcac803a5705e63a2bd2b9be20a406f91d77eb3706db38094e3",
+        "aralik_ms": [
+          1130,
+          1610
+        ],
+        "text": "kalem",
+        "birim": "sozcuk",
+        "okunan": "kalem",
+        "aday9": "kalem",
+        "skor9": -1.1160954236984253,
+        "karar3": "kalem",
+        "karar9": ""
+      },
+      {
+        "klip": "S04_kalem_02",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_kalem_02.mp4",
+        "sha256": "6d307143f7b587890b98fe2d8797eb354265afdc0b42dc1e0f762a62f9a65ef7",
+        "aralik_ms": [
+          1030,
+          1460
+        ],
+        "text": "kalem",
+        "birim": "sozcuk",
+        "okunan": "kalem",
+        "aday9": "kalem",
+        "skor9": -0.47195112705230713,
+        "karar3": "kalem",
+        "karar9": "kalem"
+      },
+      {
+        "klip": "S04_kasa_01",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_kasa_01.mp4",
+        "sha256": "783ba342d08e46c051e2ca6e29b78e682f697c8709f03b90708385facd9b579a",
+        "aralik_ms": [
+          1170,
+          1580
+        ],
+        "text": "kasa",
+        "birim": "sozcuk",
+        "okunan": "hoş geldiniz",
+        "aday9": "hoş geldiniz",
+        "skor9": -2.5193302631378174,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "S04_kasa_02",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_kasa_02.mp4",
+        "sha256": "95df18811d96e5d54db746e2724e05814d75ae1eee8d1086d560cb3d81494f1f",
+        "aralik_ms": [
+          1660,
+          1980
+        ],
+        "text": "kasa",
+        "birim": "sozcuk",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": -0.9127135872840881,
+        "karar3": "",
+        "karar9": "selam"
+      },
+      {
+        "klip": "S04_masa_01",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_masa_01.mp4",
+        "sha256": "edf325eb8b8909310eaf0628cfff79826b88e0379ab54da1ca2870d65ff8fcd5",
+        "aralik_ms": [
+          820,
+          1180
+        ],
+        "text": "masa",
+        "birim": "sozcuk",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": -1.7071805000305176,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "S04_masa_02",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_masa_02.mp4",
+        "sha256": "d2eee4fd95a8b4624bd267683c0a1b71a7825b1fb73f253e868ff8d9da7be8e0",
+        "aralik_ms": [
+          1160,
+          1610
+        ],
+        "text": "masa",
+        "birim": "sozcuk",
+        "okunan": "masa",
+        "aday9": "masa",
+        "skor9": -2.143052339553833,
+        "karar3": "masa",
+        "karar9": ""
+      },
+      {
+        "klip": "S04_kalem_01",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_kalem_01.mp4",
+        "sha256": "4a6aa8592212dfcac803a5705e63a2bd2b9be20a406f91d77eb3706db38094e3",
+        "aralik_ms": [
+          500,
+          900
+        ],
+        "text": "şurada",
+        "birim": "baglam_negatifi",
+        "okunan": "özür dilerim",
+        "aday9": "özür dilerim",
+        "skor9": -0.9747389554977417,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "S04_kalem_01",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_kalem_01.mp4",
+        "sha256": "4a6aa8592212dfcac803a5705e63a2bd2b9be20a406f91d77eb3706db38094e3",
+        "aralik_ms": [
+          880,
+          1060
+        ],
+        "text": "bir",
+        "birim": "baglam_negatifi",
+        "okunan": "bir",
+        "aday9": "",
+        "skor9": null,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "S04_kasa_01",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_kasa_01.mp4",
+        "sha256": "783ba342d08e46c051e2ca6e29b78e682f697c8709f03b90708385facd9b579a",
+        "aralik_ms": [
+          420,
+          860
+        ],
+        "text": "şurada",
+        "birim": "baglam_negatifi",
+        "okunan": "özür dilerim",
+        "aday9": "özür dilerim",
+        "skor9": -2.199425220489502,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "S04_kasa_01",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_kasa_01.mp4",
+        "sha256": "783ba342d08e46c051e2ca6e29b78e682f697c8709f03b90708385facd9b579a",
+        "aralik_ms": [
+          860,
+          1060
+        ],
+        "text": "bir",
+        "birim": "baglam_negatifi",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": -2.192380905151367,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "S04_kasa_02",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_kasa_02.mp4",
+        "sha256": "95df18811d96e5d54db746e2724e05814d75ae1eee8d1086d560cb3d81494f1f",
+        "aralik_ms": [
+          1040,
+          1420
+        ],
+        "text": "yanında",
+        "birim": "baglam_negatifi",
+        "okunan": "merhaba",
+        "aday9": "merhaba",
+        "skor9": -1.3803926706314087,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "S04_kasa_02",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_kasa_02.mp4",
+        "sha256": "95df18811d96e5d54db746e2724e05814d75ae1eee8d1086d560cb3d81494f1f",
+        "aralik_ms": [
+          1420,
+          1600
+        ],
+        "text": "bir",
+        "birim": "baglam_negatifi",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": -1.4297163486480713,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "S04_masa_01",
+        "dosya": "veri\\turkce\\ham\\S04\\S04_masa_01.mp4",
+        "sha256": "edf325eb8b8909310eaf0628cfff79826b88e0379ab54da1ca2870d65ff8fcd5",
+        "aralik_ms": [
+          480,
+          660
+        ],
+        "text": "bir",
+        "birim": "baglam_negatifi",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": -2.728499174118042,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "selam/selam/064",
+        "text": "selam",
+        "birim": "berkol",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": 0.4161367416381836,
+        "karar3": "",
+        "karar9": "selam"
+      },
+      {
+        "klip": "selam/selam/123",
+        "text": "selam",
+        "birim": "berkol",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": 0.9380431175231934,
+        "karar3": "",
+        "karar9": "selam"
+      },
+      {
+        "klip": "selam/selam/091",
+        "text": "selam",
+        "birim": "berkol",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": 0.848823070526123,
+        "karar3": "",
+        "karar9": "selam"
+      },
+      {
+        "klip": "merhaba/merhaba/211",
+        "text": "merhaba",
+        "birim": "berkol",
+        "okunan": "merhaba",
+        "aday9": "merhaba",
+        "skor9": 0.8920016288757324,
+        "karar3": "",
+        "karar9": "merhaba"
+      },
+      {
+        "klip": "merhaba/merhaba/245",
+        "text": "merhaba",
+        "birim": "berkol",
+        "okunan": "var",
+        "aday9": "",
+        "skor9": null,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "merhaba/merhaba/052",
+        "text": "merhaba",
+        "birim": "berkol",
+        "okunan": "merhaba",
+        "aday9": "merhaba",
+        "skor9": 1.992186188697815,
+        "karar3": "",
+        "karar9": "merhaba"
+      },
+      {
+        "klip": "gunaydin/gunaydin/137",
+        "text": "günaydın",
+        "birim": "berkol",
+        "okunan": "günaydın",
+        "aday9": "günaydın",
+        "skor9": -0.08234930038452148,
+        "karar3": "",
+        "karar9": "günaydın"
+      },
+      {
+        "klip": "gunaydin/gunaydin/115",
+        "text": "günaydın",
+        "birim": "berkol",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": -0.8325695991516113,
+        "karar3": "",
+        "karar9": "selam"
+      },
+      {
+        "klip": "gunaydin/gunaydin/094",
+        "text": "günaydın",
+        "birim": "berkol",
+        "okunan": "günaydın",
+        "aday9": "günaydın",
+        "skor9": 1.6453170776367188,
+        "karar3": "",
+        "karar9": "günaydın"
+      },
+      {
+        "klip": "hosgeldiniz/hosgeldiniz/063",
+        "text": "hoş geldiniz",
+        "birim": "berkol",
+        "okunan": "hoş geldiniz",
+        "aday9": "hoş geldiniz",
+        "skor9": 2.339956283569336,
+        "karar3": "",
+        "karar9": "hoş geldiniz"
+      },
+      {
+        "klip": "hosgeldiniz/hosgeldiniz/203",
+        "text": "hoş geldiniz",
+        "birim": "berkol",
+        "okunan": "hoş geldiniz",
+        "aday9": "hoş geldiniz",
+        "skor9": 2.4494104385375977,
+        "karar3": "",
+        "karar9": "hoş geldiniz"
+      },
+      {
+        "klip": "ozurdilerim/ozurdilerim/164",
+        "text": "özür dilerim",
+        "birim": "berkol",
+        "okunan": "hoş geldiniz",
+        "aday9": "hoş geldiniz",
+        "skor9": -5.056514739990234,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "ozurdilerim/ozurdilerim/096",
+        "text": "özür dilerim",
+        "birim": "berkol",
+        "okunan": "özür dilerim",
+        "aday9": "özür dilerim",
+        "skor9": 0.8445522785186768,
+        "karar3": "",
+        "karar9": "özür dilerim"
+      },
+      {
+        "klip": "ozurdilerim/ozurdilerim/002",
+        "text": "özür dilerim",
+        "birim": "berkol",
+        "okunan": "hoş geldiniz",
+        "aday9": "hoş geldiniz",
+        "skor9": -2.831509590148926,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "tesekkurederim/tesekkurederim/084",
+        "text": "teşekkür ederim",
+        "birim": "berkol",
+        "okunan": "merhaba",
+        "aday9": "merhaba",
+        "skor9": -0.8405921459197998,
+        "karar3": "",
+        "karar9": "merhaba"
+      },
+      {
+        "klip": "tesekkurederim/tesekkurederim/133",
+        "text": "teşekkür ederim",
+        "birim": "berkol",
+        "okunan": "kasa",
+        "aday9": "kasa",
+        "skor9": -5.178786754608154,
+        "karar3": "",
+        "karar9": ""
+      }
+    ],
+    "test": [
+      {
+        "klip": "S08_01",
+        "dosya": "veri/multivsr/pilot_test/s08/S08_01.mp4",
+        "sha256": "c28c29f652833f7a8dbace75d67d1d078e5ce6f4709091c4380c1924a25953f6",
+        "aralik_ms": [
+          1040,
+          1340
+        ],
+        "text": "masa",
+        "birim": "sozcuk",
+        "whisper_susturulmus": "Huzur atta minim yurtta.",
+        "orijinal": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.26.23.mp4",
+        "orijinal_sha256": "56a065d88b7116b3095d4aa49f950796805e9bc12070a2e767f7c001da52d3e4",
+        "okunan": "masa",
+        "aday9": "masa",
+        "skor9": 2.17659854888916,
+        "karar3": "masa",
+        "karar9": "masa"
+      },
+      {
+        "klip": "S08_02",
+        "dosya": "veri/multivsr/pilot_test/s08/S08_02.mp4",
+        "sha256": "bdd90fe592b758080b9f844ec77ca16c4739d18be1d69ebfa1ac00e8e3c91ecf",
+        "aralik_ms": [
+          1280,
+          1600
+        ],
+        "text": "kasa",
+        "birim": "sozcuk",
+        "whisper_susturulmus": "fotoğrafda bir şey gördüm.",
+        "orijinal": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.26.36.mp4",
+        "orijinal_sha256": "88ff9bbb05d55464664bb6b5f50dd2f1c72cf31ea5141ea442fab6069d2ce55e",
+        "okunan": "kasa",
+        "aday9": "kasa",
+        "skor9": -2.0096640586853027,
+        "karar3": "kasa",
+        "karar9": ""
+      },
+      {
+        "klip": "S08_03",
+        "dosya": "veri/multivsr/pilot_test/s08/S08_03.mp4",
+        "sha256": "5cb8f3f5d139200cecb763ff325bed400b51db5b285101fba636310266a3e02d",
+        "aralik_ms": [
+          980,
+          1360
+        ],
+        "text": "kalem",
+        "birim": "sozcuk",
+        "whisper_susturulmus": "fotoğrafı bir şey mi öldü?",
+        "orijinal": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.26.55.mp4",
+        "orijinal_sha256": "8cc837ef10d57cad56c6b2f64ea83ed8f224316cb7a3c6a05a2914fa48c5413f",
+        "okunan": "kalem",
+        "aday9": "kalem",
+        "skor9": -0.27416694164276123,
+        "karar3": "kalem",
+        "karar9": "kalem"
+      },
+      {
+        "klip": "S08_04",
+        "dosya": "veri/multivsr/pilot_test/s08/S08_04.mp4",
+        "sha256": "2ac1a027b99ab70930f30849923c34518fb08096ab6c59273c6e60325684840b",
+        "aralik_ms": [
+          1020,
+          1360
+        ],
+        "text": "maşa",
+        "birim": "sozcuk",
+        "whisper_susturulmus": "Fotoğrafda bir şey gördüm.",
+        "orijinal": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.27.07.mp4",
+        "orijinal_sha256": "03c6b2c0806bdaab024e227377f51106a56df05127af3c89e493e3cd2e85fb60",
+        "okunan": "merhaba",
+        "aday9": "merhaba",
+        "skor9": -0.9949995279312134,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "S08_05",
+        "dosya": "veri/multivsr/pilot_test/s08/S08_05.mp4",
+        "sha256": "789c92734001314f90609c0011886466c0ee853e8de07f40db6fe4432c837f9e",
+        "aralik_ms": [
+          1220,
+          1560
+        ],
+        "text": "kaza",
+        "birim": "sozcuk",
+        "whisper_susturulmus": "Fazarlar da bir de tuttuğumun oradını.",
+        "orijinal": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.27.22.mp4",
+        "orijinal_sha256": "7d1535f3a11a023fc52b19b21bd913b6bcdf8e14eb42fa5223d41a8bc9503b42",
+        "okunan": "kasa",
+        "aday9": "kasa",
+        "skor9": -0.840945839881897,
+        "karar3": "kasa",
+        "karar9": "kasa"
+      },
+      {
+        "klip": "S08_06",
+        "dosya": "veri/multivsr/pilot_test/s08/S08_06.mp4",
+        "sha256": "84cca3bc49e23e9753c05754432b9ff081d4f1810ba2ebb9bf6e24f9cc91f8fd",
+        "aralik_ms": [
+          960,
+          1260
+        ],
+        "text": "kale",
+        "birim": "sozcuk",
+        "whisper_susturulmus": "fotoğrafı da bir şey gördüm.",
+        "orijinal": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.27.33.mp4",
+        "orijinal_sha256": "10e18d8bdf948f4705a6c5608e76f4270752202b4f4ccff8f1c1abfb3c66cd9c",
+        "okunan": "",
+        "aday9": "",
+        "skor9": null,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "S08_07",
+        "dosya": "veri/multivsr/pilot_test/s08/S08_07.mp4",
+        "sha256": "de0a4174ed2747129b46a076f7f7a10bce80eb1ce0c222d15a85ea7fb74ae29c",
+        "aralik_ms": [
+          1800,
+          2140
+        ],
+        "text": "masa",
+        "birim": "sozcuk",
+        "whisper_susturulmus": "Az önce gördüğüm şey bir...",
+        "orijinal": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.27.47.mp4",
+        "orijinal_sha256": "75bfa470800de5c3f69835d78f4b454ee2e70b29162ab753c93808fe90e61ff5",
+        "okunan": "masa",
+        "aday9": "masa",
+        "skor9": -0.6911081075668335,
+        "karar3": "masa",
+        "karar9": "masa"
+      },
+      {
+        "klip": "S08_08",
+        "dosya": "veri/multivsr/pilot_test/s08/S08_08.mp4",
+        "sha256": "6e5cb62adcf308fe4a3148d5ebdc928e20a3d0eb405e7a32091fe593474b014b",
+        "aralik_ms": [
+          2240,
+          2620
+        ],
+        "text": "kasa",
+        "birim": "sozcuk",
+        "whisper_susturulmus": "Az önce gördüğüm bir şey bir...",
+        "orijinal": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.28.01.mp4",
+        "orijinal_sha256": "d1149d13f74fbf34d93a3dd216208bf6e6a1dbfe3bd21cc4c9eaaa8a32c9bb85",
+        "okunan": "kalem",
+        "aday9": "kalem",
+        "skor9": -1.2509397268295288,
+        "karar3": "kalem",
+        "karar9": ""
+      },
+      {
+        "klip": "S08_09",
+        "dosya": "veri/multivsr/pilot_test/s08/S08_09.mp4",
+        "sha256": "d84f325618dd19c134378302493fcf0d31649a1ff74372f966af35fb03e72076",
+        "aralik_ms": [
+          1540,
+          1920
+        ],
+        "text": "kalem",
+        "birim": "sozcuk",
+        "whisper_susturulmus": "Az önce gördüğüm şeyin bir...",
+        "orijinal": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.28.17.mp4",
+        "orijinal_sha256": "4eb929f10378aa7420eedf63d8ad1670999568f8f6039f6f3dbcdbb542be4b08",
+        "okunan": "kalem",
+        "aday9": "kalem",
+        "skor9": -0.9889134168624878,
+        "karar3": "kalem",
+        "karar9": ""
+      },
+      {
+        "klip": "S08_10",
+        "dosya": "veri/multivsr/pilot_test/s08/S08_10.mp4",
+        "sha256": "5889f16bf6d99bc3a098425fbeccb96ac674550a708fe93f4c6f11347bf945d5",
+        "aralik_ms": [
+          1700,
+          2060
+        ],
+        "text": "maşa",
+        "birim": "sozcuk",
+        "whisper_susturulmus": "Aslında gördüğüm şeyi bir...",
+        "orijinal": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.28.37.mp4",
+        "orijinal_sha256": "fb6c366c43f1aba1ad9d38a88d6a30a16fde22ea6a1f87405f3674b572408a1c",
+        "okunan": "merhaba",
+        "aday9": "merhaba",
+        "skor9": -1.8742530345916748,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "S08_11",
+        "dosya": "veri/multivsr/pilot_test/s08/S08_11.mp4",
+        "sha256": "9ba5cc82360dec63a6a59dc4a0191781f819becce43bf5bf3e00aff9358b85a4",
+        "aralik_ms": [
+          1840,
+          2160
+        ],
+        "text": "kaza",
+        "birim": "sozcuk",
+        "whisper_susturulmus": "Az önce gördüğüm şeye iyi bir",
+        "orijinal": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.28.50.mp4",
+        "orijinal_sha256": "8b253158178835eb0ec83e67fee1e6309a21ca59b513bde643d3fc1e2dfe52e0",
+        "okunan": "kasa",
+        "aday9": "kasa",
+        "skor9": -2.9407730102539062,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "S08_12",
+        "dosya": "veri/multivsr/pilot_test/s08/S08_12.mp4",
+        "sha256": "399f1af5fcfffb3ec9a2d431a1a4fd60f673d8ab9a26ebb7634c178611e1ffe5",
+        "aralik_ms": [
+          1640,
+          1940
+        ],
+        "text": "kale",
+        "birim": "sozcuk",
+        "whisper_susturulmus": "Alınca gördüğüm şeyi bir...",
+        "orijinal": "veri\\turkce\\ham\\S08\\WhatsApp Video 2026-12-16 at 22.29.03.mp4",
+        "orijinal_sha256": "d76746ede2a01e281c42adacf9d3990ac3faf16c835ada9a427b7ee264123787",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": 0.3513387441635132,
+        "karar3": "",
+        "karar9": "selam"
+      }
+    ],
+    "test_berkol": [
+      {
+        "klip": "selam/selam/231",
+        "text": "selam",
+        "birim": "berkol",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": 0.915553092956543,
+        "karar3": "",
+        "karar9": "selam"
+      },
+      {
+        "klip": "selam/selam/208",
+        "text": "selam",
+        "birim": "berkol",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": 0.2825813293457031,
+        "karar3": "",
+        "karar9": "selam"
+      },
+      {
+        "klip": "selam/selam/128",
+        "text": "selam",
+        "birim": "berkol",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": 2.8146755695343018,
+        "karar3": "",
+        "karar9": "selam"
+      },
+      {
+        "klip": "merhaba/merhaba/152",
+        "text": "merhaba",
+        "birim": "berkol",
+        "okunan": "merhaba",
+        "aday9": "merhaba",
+        "skor9": 1.3474724292755127,
+        "karar3": "",
+        "karar9": "merhaba"
+      },
+      {
+        "klip": "merhaba/merhaba/106",
+        "text": "merhaba",
+        "birim": "berkol",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": -0.9429097175598145,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "merhaba/merhaba/065",
+        "text": "merhaba",
+        "birim": "berkol",
+        "okunan": "merhaba",
+        "aday9": "merhaba",
+        "skor9": 1.1194801330566406,
+        "karar3": "",
+        "karar9": "merhaba"
+      },
+      {
+        "klip": "gunaydin/gunaydin/056",
+        "text": "günaydın",
+        "birim": "berkol",
+        "okunan": "selam",
+        "aday9": "selam",
+        "skor9": -3.260751724243164,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "gunaydin/gunaydin/208",
+        "text": "günaydın",
+        "birim": "berkol",
+        "okunan": "günaydın",
+        "aday9": "günaydın",
+        "skor9": 0.3663797378540039,
+        "karar3": "",
+        "karar9": "günaydın"
+      },
+      {
+        "klip": "gunaydin/gunaydin/158",
+        "text": "günaydın",
+        "birim": "berkol",
+        "okunan": "var",
+        "aday9": "",
+        "skor9": null,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "hosgeldiniz/hosgeldiniz/047",
+        "text": "hoş geldiniz",
+        "birim": "berkol",
+        "okunan": "hoş geldiniz",
+        "aday9": "hoş geldiniz",
+        "skor9": 2.0753307342529297,
+        "karar3": "",
+        "karar9": "hoş geldiniz"
+      },
+      {
+        "klip": "hosgeldiniz/hosgeldiniz/141",
+        "text": "hoş geldiniz",
+        "birim": "berkol",
+        "okunan": "hoş geldiniz",
+        "aday9": "hoş geldiniz",
+        "skor9": 1.1898958683013916,
+        "karar3": "",
+        "karar9": "hoş geldiniz"
+      },
+      {
+        "klip": "ozurdilerim/ozurdilerim/187",
+        "text": "özür dilerim",
+        "birim": "berkol",
+        "okunan": "özür dilerim",
+        "aday9": "özür dilerim",
+        "skor9": 2.2044413089752197,
+        "karar3": "",
+        "karar9": "özür dilerim"
+      },
+      {
+        "klip": "ozurdilerim/ozurdilerim/141",
+        "text": "özür dilerim",
+        "birim": "berkol",
+        "okunan": "hoş geldiniz",
+        "aday9": "hoş geldiniz",
+        "skor9": -1.9400303363800049,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "ozurdilerim/ozurdilerim/009",
+        "text": "özür dilerim",
+        "birim": "berkol",
+        "okunan": "hoş geldiniz",
+        "aday9": "hoş geldiniz",
+        "skor9": 0.457033634185791,
+        "karar3": "",
+        "karar9": "hoş geldiniz"
+      },
+      {
+        "klip": "tesekkurederim/tesekkurederim/047",
+        "text": "teşekkür ederim",
+        "birim": "berkol",
+        "okunan": "merhaba",
+        "aday9": "merhaba",
+        "skor9": -1.687394142150879,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "tesekkurederim/tesekkurederim/097",
+        "text": "teşekkür ederim",
+        "birim": "berkol",
+        "okunan": "özür dilerim",
+        "aday9": "özür dilerim",
+        "skor9": -2.7237467765808105,
+        "karar3": "",
+        "karar9": ""
+      },
+      {
+        "klip": "tesekkurederim/tesekkurederim/104",
+        "text": "teşekkür ederim",
+        "birim": "berkol",
+        "okunan": "merhaba",
+        "aday9": "merhaba",
+        "skor9": -4.5642619132995605,
+        "karar3": "",
+        "karar9": ""
+      }
+    ]
+  },
+  "egitim_sayilari": {
+    "kalem": 6,
+    "kasa": 6,
+    "masa": 6,
+    "selam": 10,
+    "merhaba": 10,
+    "günaydın": 7,
+    "hoş geldiniz": 9,
+    "özür dilerim": 10,
+    "teşekkür ederim": 10
+  }
+}

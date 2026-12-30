@@ -1,0 +1,13 @@
+veri/
+demo_ciktilari/
+araclar/
+venv/
+__pycache__/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.pth
+*.bin
+model/multivsr/upstream/
+model/multivsr/weights/

@@ -1,0 +1,2278 @@
+{
+  "seed": "gizlendi",
+  "device": "cuda:0",
+  "split_unit": "clip",
+  "speaker_disjoint_verified": false,
+  "labels": [
+    "selam",
+    "merhaba",
+    "gunaydin",
+    "hosgeldiniz",
+    "ozurdilerim",
+    "tesekkurederim"
+  ],
+  "split_counts": {
+    "train": 978,
+    "dev": 210,
+    "test": 210
+  },
+  "failures": {
+    "gunaydin/gunaydin/018": "Yüz bulunamadı.",
+    "ozurdilerim/ozurdilerim/001": "Yüz bulunamadı.",
+    "ozurdilerim/ozurdilerim/113": "too much bias in height"
+  },
+  "models": {
+    "bgru": {
+      "best_epoch": 46,
+      "test_count": 210,
+      "covered": 210,
+      "correct": 129,
+      "accuracy_all": 0.6142857142857143,
+      "accuracy_covered": 0.6142857142857143,
+      "macro_f1_all": 0.6047793215575702,
+      "confusion_columns": [
+        "selam",
+        "merhaba",
+        "gunaydin",
+        "hosgeldiniz",
+        "ozurdilerim",
+        "tesekkurederim",
+        "abstention"
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          5,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          27,
+          6,
+          3,
+          0,
+          3,
+          0
+        ],
+        [
+          11,
+          2,
+          22,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          26,
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          3,
+          12,
+          11,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8,
+          8,
+          20,
+          0
+        ]
+      ],
+      "predictions": [
+        {
+          "id": "selam/selam/006",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/009",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/015",
+          "label": "selam",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "selam/selam/017",
+          "label": "selam",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "selam/selam/030",
+          "label": "selam",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "selam/selam/033",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/046",
+          "label": "selam",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "selam/selam/062",
+          "label": "selam",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "selam/selam/067",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/070",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/071",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/081",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/084",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/085",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/098",
+          "label": "selam",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "selam/selam/101",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/108",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/125",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/128",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/130",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/135",
+          "label": "selam",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "selam/selam/137",
+          "label": "selam",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "selam/selam/140",
+          "label": "selam",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "selam/selam/148",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/154",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/158",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/169",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/185",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/199",
+          "label": "selam",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "selam/selam/201",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/203",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/208",
+          "label": "selam",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "selam/selam/213",
+          "label": "selam",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "selam/selam/218",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/231",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "merhaba/merhaba/003",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/011",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/022",
+          "label": "merhaba",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "merhaba/merhaba/030",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/031",
+          "label": "merhaba",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "merhaba/merhaba/039",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/044",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/053",
+          "label": "merhaba",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "merhaba/merhaba/057",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/058",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/062",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/065",
+          "label": "merhaba",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "merhaba/merhaba/067",
+          "label": "merhaba",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "merhaba/merhaba/070",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/088",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/095",
+          "label": "merhaba",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "merhaba/merhaba/106",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/115",
+          "label": "merhaba",
+          "prediction": "selam"
+        },
+        {
+          "id": "merhaba/merhaba/126",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/130",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/135",
+          "label": "merhaba",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "merhaba/merhaba/137",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/138",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/146",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/147",
+          "label": "merhaba",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "merhaba/merhaba/151",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/152",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/159",
+          "label": "merhaba",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "merhaba/merhaba/181",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/184",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/192",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/200",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/207",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/225",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/228",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/233",
+          "label": "merhaba",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "merhaba/merhaba/252",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/259",
+          "label": "merhaba",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "merhaba/merhaba/262",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/265",
+          "label": "merhaba",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "gunaydin/gunaydin/002",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/006",
+          "label": "gunaydin",
+          "prediction": "selam"
+        },
+        {
+          "id": "gunaydin/gunaydin/015",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/024",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/031",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/049",
+          "label": "gunaydin",
+          "prediction": "selam"
+        },
+        {
+          "id": "gunaydin/gunaydin/054",
+          "label": "gunaydin",
+          "prediction": "selam"
+        },
+        {
+          "id": "gunaydin/gunaydin/056",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/058",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/060",
+          "label": "gunaydin",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "gunaydin/gunaydin/072",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/074",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/080",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/085",
+          "label": "gunaydin",
+          "prediction": "selam"
+        },
+        {
+          "id": "gunaydin/gunaydin/096",
+          "label": "gunaydin",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "gunaydin/gunaydin/100",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/119",
+          "label": "gunaydin",
+          "prediction": "selam"
+        },
+        {
+          "id": "gunaydin/gunaydin/125",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/133",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/134",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/145",
+          "label": "gunaydin",
+          "prediction": "selam"
+        },
+        {
+          "id": "gunaydin/gunaydin/150",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/151",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/158",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/171",
+          "label": "gunaydin",
+          "prediction": "selam"
+        },
+        {
+          "id": "gunaydin/gunaydin/178",
+          "label": "gunaydin",
+          "prediction": "selam"
+        },
+        {
+          "id": "gunaydin/gunaydin/189",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/195",
+          "label": "gunaydin",
+          "prediction": "selam"
+        },
+        {
+          "id": "gunaydin/gunaydin/205",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/206",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/207",
+          "label": "gunaydin",
+          "prediction": "selam"
+        },
+        {
+          "id": "gunaydin/gunaydin/208",
+          "label": "gunaydin",
+          "prediction": "selam"
+        },
+        {
+          "id": "gunaydin/gunaydin/210",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/227",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/230",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/022",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/023",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/026",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/038",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/047",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/049",
+          "label": "hosgeldiniz",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/050",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/070",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/074",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/079",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/083",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/099",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/101",
+          "label": "hosgeldiniz",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/103",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/104",
+          "label": "hosgeldiniz",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/105",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/115",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/118",
+          "label": "hosgeldiniz",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/127",
+          "label": "hosgeldiniz",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/141",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/142",
+          "label": "hosgeldiniz",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/150",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/153",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/166",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/168",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/174",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/179",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/183",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/185",
+          "label": "hosgeldiniz",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/192",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/200",
+          "label": "hosgeldiniz",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/211",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/216",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/226",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/005",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/006",
+          "label": "ozurdilerim",
+          "prediction": "selam"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/008",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/009",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/013",
+          "label": "ozurdilerim",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/018",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/026",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/030",
+          "label": "ozurdilerim",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/045",
+          "label": "ozurdilerim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/051",
+          "label": "ozurdilerim",
+          "prediction": "selam"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/052",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/061",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/078",
+          "label": "ozurdilerim",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/083",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/084",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/103",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/105",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/106",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/112",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/115",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/123",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/135",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/137",
+          "label": "ozurdilerim",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/141",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/154",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/179",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/187",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/188",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/192",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/201",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/006",
+          "label": "tesekkurederim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/022",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/023",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/028",
+          "label": "tesekkurederim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/029",
+          "label": "tesekkurederim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/030",
+          "label": "tesekkurederim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/037",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/040",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/047",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/052",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/053",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/056",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/061",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/074",
+          "label": "tesekkurederim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/079",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/080",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/085",
+          "label": "tesekkurederim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/088",
+          "label": "tesekkurederim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/097",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/098",
+          "label": "tesekkurederim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/104",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/108",
+          "label": "tesekkurederim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/112",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/120",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/124",
+          "label": "tesekkurederim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/138",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/144",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/146",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/157",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/160",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/175",
+          "label": "tesekkurederim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/180",
+          "label": "tesekkurederim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/181",
+          "label": "tesekkurederim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/184",
+          "label": "tesekkurederim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/189",
+          "label": "tesekkurederim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/237",
+          "label": "tesekkurederim",
+          "prediction": "hosgeldiniz"
+        }
+      ]
+    },
+    "auto": {
+      "best_epoch": 48,
+      "test_count": 210,
+      "covered": 210,
+      "correct": 200,
+      "accuracy_all": 0.9523809523809523,
+      "accuracy_covered": 0.9523809523809523,
+      "macro_f1_all": 0.9478438815139582,
+      "confusion_columns": [
+        "selam",
+        "merhaba",
+        "gunaydin",
+        "hosgeldiniz",
+        "ozurdilerim",
+        "tesekkurederim",
+        "abstention"
+      ],
+      "confusion_matrix": [
+        [
+          33,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          40,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          35,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          32,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          24,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          36,
+          0
+        ]
+      ],
+      "predictions": [
+        {
+          "id": "selam/selam/006",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/009",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/015",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/017",
+          "label": "selam",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "selam/selam/030",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/033",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/046",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/062",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/067",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/070",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/071",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/081",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/084",
+          "label": "selam",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "selam/selam/085",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/098",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/101",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/108",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/125",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/128",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/130",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/135",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/137",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/140",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/148",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/154",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/158",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/169",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/185",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/199",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/201",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/203",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/208",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/213",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/218",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "selam/selam/231",
+          "label": "selam",
+          "prediction": "selam"
+        },
+        {
+          "id": "merhaba/merhaba/003",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/011",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/022",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/030",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/031",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/039",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/044",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/053",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/057",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/058",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/062",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/065",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/067",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/070",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/088",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/095",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/106",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/115",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/126",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/130",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/135",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/137",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/138",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/146",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/147",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/151",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/152",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/159",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/181",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/184",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/192",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/200",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/207",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/225",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/228",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/233",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/252",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/259",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/262",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "merhaba/merhaba/265",
+          "label": "merhaba",
+          "prediction": "merhaba"
+        },
+        {
+          "id": "gunaydin/gunaydin/002",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/006",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/015",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/024",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/031",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/049",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/054",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/056",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/058",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/060",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/072",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/074",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/080",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/085",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/096",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/100",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/119",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/125",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/133",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/134",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/145",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/150",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/151",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/158",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/171",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/178",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/189",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/195",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/205",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/206",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/207",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/208",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/210",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/227",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "gunaydin/gunaydin/230",
+          "label": "gunaydin",
+          "prediction": "gunaydin"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/022",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/023",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/026",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/038",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/047",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/049",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/050",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/070",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/074",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/079",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/083",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/099",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/101",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/103",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/104",
+          "label": "hosgeldiniz",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/105",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/115",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/118",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/127",
+          "label": "hosgeldiniz",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/141",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/142",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/150",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/153",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/166",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/168",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/174",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/179",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/183",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/185",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/192",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/200",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/211",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/216",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "hosgeldiniz/hosgeldiniz/226",
+          "label": "hosgeldiniz",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/005",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/006",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/008",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/009",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/013",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/018",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/026",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/030",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/045",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/051",
+          "label": "ozurdilerim",
+          "prediction": "selam"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/052",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/061",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/078",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/083",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/084",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/103",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/105",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/106",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/112",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/115",
+          "label": "ozurdilerim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/123",
+          "label": "ozurdilerim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/135",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/137",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/141",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/154",
+          "label": "ozurdilerim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/179",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/187",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/188",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/192",
+          "label": "ozurdilerim",
+          "prediction": "hosgeldiniz"
+        },
+        {
+          "id": "ozurdilerim/ozurdilerim/201",
+          "label": "ozurdilerim",
+          "prediction": "ozurdilerim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/006",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/022",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/023",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/028",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/029",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/030",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/037",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/040",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/047",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/052",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/053",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/056",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/061",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/074",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/079",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/080",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/085",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/088",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/097",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/098",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/104",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/108",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/112",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/120",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/124",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/138",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/144",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/146",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/157",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/160",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/175",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/180",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/181",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/184",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/189",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        },
+        {
+          "id": "tesekkurederim/tesekkurederim/237",
+          "label": "tesekkurederim",
+          "prediction": "tesekkurederim"
+        }
+      ]
+    }
+  }
+}
